@@ -22,6 +22,7 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/LocomotionAction/BP_PlayerAction_Sprint",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
@@ -29,9 +30,11 @@
     ],
     "referencers": [
       "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/InventoryPreview/BP_PlayerBase_InventoryPreview"
     ],
     "non_architecture_dependency_count": 6,
@@ -135,6 +138,40 @@
         }
       },
       {
+        "name": "ArrivalTolerance",
+        "guid": "6FA04801464F414D1B6D149318F8B0E4",
+        "friendly_name": "Arrival Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ArrivalYawTolerance",
+        "guid": "5D418AD143082D8085146B92F6565772",
+        "friendly_name": "Arrival Yaw Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bDebugShadowStrike",
         "guid": "789970E348E5A3B2AD93DB955CE3C623",
         "friendly_name": "Debug Shadow Strike",
@@ -203,6 +240,23 @@
         }
       },
       {
+        "name": "bOwnsTravelMovement",
+        "guid": "D451374B4EA30765CE1C30B340F6D850",
+        "friendly_name": "Owns Travel Movement",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bPreviousCanBeInterrupted",
         "guid": "028077F545DC45599C9B3EB36E7DCD75",
         "friendly_name": "Previous Can be Interrupted",
@@ -237,10 +291,44 @@
         }
       },
       {
+        "name": "bPreviousTravelControllerYaw",
+        "guid": "D30CCB694CBCCE9696D2F293BD5E8C74",
+        "friendly_name": "Previous Travel Controller Yaw",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bShadowStrikeActive",
         "guid": "546E4A37466BF486F7ED3A8D48B6F1D3",
         "friendly_name": "Shadow Strike Active",
         "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bTravelWasNavWalking",
+        "guid": "47D9C7AC43ECF151A9A416861C220BD3",
+        "friendly_name": "Travel Was Nav Walking",
+        "category": "Default",
         "property_flags": 65541,
         "default_value": null,
         "type": {
@@ -747,6 +835,23 @@
         }
       },
       {
+        "name": "TargetDisplacementTolerance",
+        "guid": "F1E3819D429526CF5854CB96390B681E",
+        "friendly_name": "Target Displacement Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "TargetingComp",
         "guid": "BF360749420D61F17EE7A09DE7A4B523",
         "friendly_name": "Targeting Comp",
@@ -785,6 +890,23 @@
         "guid": "E5ABE382431D98E56F83A6923E462351",
         "friendly_name": "Travel Alpha",
         "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelApproachYaw",
+        "guid": "54D19846412B6406D1ED84A351E2DC27",
+        "friendly_name": "Travel Approach Yaw",
+        "category": "Default",
         "property_flags": 65541,
         "default_value": null,
         "type": {
@@ -842,6 +964,23 @@
           "category": "struct",
           "sub_category": null,
           "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Rotator'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelInputController",
+        "guid": "70A5A76047804194643016AF9A23D5CD",
+        "friendly_name": "Travel Input Controller",
+        "category": "Default",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.Controller'",
           "container": null,
           "is_reference": false,
           "is_const": false,
@@ -952,7 +1091,15 @@
         "ValidateShadowTravelStep",
         "ReleaseShadowPlayerAction",
         "UpdateShadowExecution",
-        "CancelOwnedShadowExecution"
+        "CancelOwnedShadowExecution",
+        "HasReachedShadowTravelPose",
+        "AcquireShadowTravelMovement",
+        "ReleaseShadowTravelMovement",
+        "MatchesShadowExecutionRequest",
+        "TrySetShadowTravelEntry",
+        "HasAuthorizedShadowExecutionRequest",
+        "ClearPendingShadowExecutionRequest",
+        "RestoreShadowPlayerFlags"
       ],
       "macros": [],
       "delegates": [],

@@ -42,6 +42,23 @@
       }
     },
     {
+      "name": "bOwnsShadowEnemyExecution",
+      "guid": "CCE13D4247A7FD1237AF3D96B4BBB9B3",
+      "friendly_name": "Owns Shadow Enemy Execution",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bStartedFromShadowStrike",
       "guid": "DC97D950414EAF96D5AA2A8104872F8B",
       "friendly_name": "Started from Shadow Strike",
@@ -52,6 +69,40 @@
         "category": "bool",
         "sub_category": null,
         "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "OwnedShadowSceneAsset",
+      "guid": "7C1CA4EA450F62FCC48AB4A3ADCF4CCC",
+      "friendly_name": "Owned Shadow Scene Asset",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneAsset'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "ShadowExecutionRequestId",
+      "guid": "094F811C457BA3332D1228BC27204741",
+      "friendly_name": "Shadow Execution Request Id",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "struct",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",
         "container": null,
         "is_reference": false,
         "is_const": false,
@@ -108,21 +159,21 @@
       "name": "StartAction",
       "kind": "function",
       "guid": "9C89A3734546D78A27B9E9B73CDBB327",
-      "node_count": 111,
-      "pin_count": 351,
-      "connection_count": 127,
-      "exec_connection_count": 50,
-      "data_connection_count": 77
+      "node_count": 123,
+      "pin_count": 394,
+      "connection_count": 147,
+      "exec_connection_count": 68,
+      "data_connection_count": 79
     },
     {
       "name": "EndAction",
       "kind": "function",
       "guid": "0131FBA1422DFF3EA6447AB82ED8AEDB",
-      "node_count": 40,
-      "pin_count": 116,
-      "connection_count": 40,
-      "exec_connection_count": 17,
-      "data_connection_count": 23
+      "node_count": 46,
+      "pin_count": 139,
+      "connection_count": 46,
+      "exec_connection_count": 21,
+      "data_connection_count": 25
     },
     {
       "name": "SelectExecutionToPush",
@@ -158,20 +209,90 @@
       "name": "CancelOwnedShadowScene",
       "kind": "function",
       "guid": "DC4BEC4E47DD4A8166A43E9AE3ADB5B6",
-      "node_count": 15,
-      "pin_count": 44,
-      "connection_count": 18,
-      "exec_connection_count": 7,
+      "node_count": 26,
+      "pin_count": 84,
+      "connection_count": 33,
+      "exec_connection_count": 15,
+      "data_connection_count": 18
+    },
+    {
+      "name": "TryBuildExecutionBindings",
+      "kind": "function",
+      "guid": "D57414954BAAB7146BAFE184FA6EA293",
+      "node_count": 55,
+      "pin_count": 181,
+      "connection_count": 72,
+      "exec_connection_count": 18,
+      "data_connection_count": 54
+    },
+    {
+      "name": "IsOwnedShadowSceneActive",
+      "kind": "function",
+      "guid": "B0E6F8384C51C46331C00488A431C223",
+      "node_count": 11,
+      "pin_count": 33,
+      "connection_count": 13,
+      "exec_connection_count": 5,
+      "data_connection_count": 8
+    },
+    {
+      "name": "IsOwnedShadowParticipant",
+      "kind": "function",
+      "guid": "004D464E44A27450BD4819A82D376197",
+      "node_count": 35,
+      "pin_count": 97,
+      "connection_count": 36,
+      "exec_connection_count": 13,
+      "data_connection_count": 23
+    },
+    {
+      "name": "CanStartExecutionScene",
+      "kind": "function",
+      "guid": "C057DBD44FC109A808D0739DE02709C9",
+      "node_count": 14,
+      "pin_count": 34,
+      "connection_count": 15,
+      "exec_connection_count": 5,
+      "data_connection_count": 10
+    },
+    {
+      "name": "ClassifyShadowExecutionEnd",
+      "kind": "function",
+      "guid": "AB7C0E0D48193947CF0159B682DE3E91",
+      "node_count": 9,
+      "pin_count": 30,
+      "connection_count": 8,
+      "exec_connection_count": 4,
+      "data_connection_count": 4
+    },
+    {
+      "name": "HasShadowPairStartedPlayback",
+      "kind": "function",
+      "guid": "787F9E284B1F93E9E6A9C693BDE9F911",
+      "node_count": 11,
+      "pin_count": 35,
+      "connection_count": 14,
+      "exec_connection_count": 6,
+      "data_connection_count": 8
+    },
+    {
+      "name": "IsExecutionBindingPlaying",
+      "kind": "function",
+      "guid": "650FB63443AC1A44A972C1B97A42C405",
+      "node_count": 14,
+      "pin_count": 38,
+      "connection_count": 16,
+      "exec_connection_count": 5,
       "data_connection_count": 11
     }
   ],
   "generated_graphs": [],
   "stats": {
-    "authored_graph_count": 7,
+    "authored_graph_count": 14,
     "generated_graph_count": 0,
-    "authored_node_count": 201,
-    "authored_pin_count": 597,
-    "authored_connection_count": 218,
+    "authored_node_count": 379,
+    "authored_pin_count": 1151,
+    "authored_connection_count": 433,
     "generated_node_count": 0,
     "generated_pin_count": 0
   },
@@ -187,14 +308,44 @@
       "file": "graphs/CancelOwnedShadowScene.json"
     },
     {
+      "name": "CanStartExecutionScene",
+      "kind": "function",
+      "file": "graphs/CanStartExecutionScene.json"
+    },
+    {
       "name": "CheckForDeath",
       "kind": "function",
       "file": "graphs/CheckForDeath.json"
     },
     {
+      "name": "ClassifyShadowExecutionEnd",
+      "kind": "function",
+      "file": "graphs/ClassifyShadowExecutionEnd.json"
+    },
+    {
       "name": "EndAction",
       "kind": "function",
       "file": "graphs/EndAction.json"
+    },
+    {
+      "name": "HasShadowPairStartedPlayback",
+      "kind": "function",
+      "file": "graphs/HasShadowPairStartedPlayback.json"
+    },
+    {
+      "name": "IsExecutionBindingPlaying",
+      "kind": "function",
+      "file": "graphs/IsExecutionBindingPlaying.json"
+    },
+    {
+      "name": "IsOwnedShadowParticipant",
+      "kind": "function",
+      "file": "graphs/IsOwnedShadowParticipant.json"
+    },
+    {
+      "name": "IsOwnedShadowSceneActive",
+      "kind": "function",
+      "file": "graphs/IsOwnedShadowSceneActive.json"
     },
     {
       "name": "SelectContextualAnimation",
@@ -210,6 +361,11 @@
       "name": "StartAction",
       "kind": "function",
       "file": "graphs/StartAction.json"
+    },
+    {
+      "name": "TryBuildExecutionBindings",
+      "kind": "function",
+      "file": "graphs/TryBuildExecutionBindings.json"
     }
   ]
 }

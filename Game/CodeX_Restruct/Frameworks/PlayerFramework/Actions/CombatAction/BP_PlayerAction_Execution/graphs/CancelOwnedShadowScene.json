@@ -6,11 +6,11 @@
     "guid": "DC4BEC4E47DD4A8166A43E9AE3ADB5B6"
   },
   "stats": {
-    "node_count": 15,
-    "pin_count": 44,
-    "connection_count": 18,
-    "exec_connection_count": 7,
-    "data_connection_count": 11
+    "node_count": 26,
+    "pin_count": 84,
+    "connection_count": 33,
+    "exec_connection_count": 15,
+    "data_connection_count": 18
   },
   "nodes": [
     {
@@ -56,17 +56,17 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_0",
-              "pin_id": "A9B08320488F281B285B8F87D9CB0D7B"
+              "node": "K2Node_IfThenElse_3",
+              "pin_id": "D25D2920485B5062568192A73C6DC6A5"
             }
           ]
         }
       ]
     },
     {
-      "name": "K2Node_VariableGet_0",
+      "name": "K2Node_VariableGet_9",
       "class": "/Script/BlueprintGraph.K2Node_VariableGet",
-      "guid": "6F3FDD58416D249EA71B108C67DD1C82",
+      "guid": "8015521B49D91FE61FA98FA28C91CDA2",
       "title": "Get bStartedFromShadowStrike",
       "position": {
         "x": 280,
@@ -85,7 +85,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "E90D646647D0E7A94898598E1E4E0043",
+          "id": "C25B2E60474798FEBF3912BA918D0AA5",
           "name": "bStartedFromShadowStrike",
           "friendly_name": null,
           "direction": "output",
@@ -106,13 +106,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_0",
-              "pin_id": "3CD616A54C654D2D80A94E816D205EE2"
+              "node": "K2Node_IfThenElse_3",
+              "pin_id": "BFC4FFEE47120CA902D89A8ED695C77C"
             }
           ]
         },
         {
-          "id": "75999A2849945D3889E3169A5366ECF7",
+          "id": "ADF353924A2239D5EE7F75AAE7B433FA",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -136,9 +136,9 @@
       ]
     },
     {
-      "name": "K2Node_IfThenElse_0",
+      "name": "K2Node_IfThenElse_3",
       "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
-      "guid": "5C61A7D74B4CA86B1016DF86142412C7",
+      "guid": "524E25A24B3F17DF39B3B39FB33D96E9",
       "title": "Branch",
       "position": {
         "x": 560,
@@ -151,7 +151,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "A9B08320488F281B285B8F87D9CB0D7B",
+          "id": "D25D2920485B5062568192A73C6DC6A5",
           "name": "execute",
           "friendly_name": null,
           "direction": "input",
@@ -178,7 +178,7 @@
           ]
         },
         {
-          "id": "3CD616A54C654D2D80A94E816D205EE2",
+          "id": "BFC4FFEE47120CA902D89A8ED695C77C",
           "name": "Condition",
           "friendly_name": null,
           "direction": "input",
@@ -199,13 +199,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_0",
-              "pin_id": "E90D646647D0E7A94898598E1E4E0043"
+              "node": "K2Node_VariableGet_9",
+              "pin_id": "C25B2E60474798FEBF3912BA918D0AA5"
             }
           ]
         },
         {
-          "id": "7A06F83849B3D7E2DE620BAFED3E58EC",
+          "id": "EC68854248F247AB52DC6B995EE66300",
           "name": "then",
           "friendly_name": "true",
           "direction": "output",
@@ -226,13 +226,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_1",
-              "pin_id": "B3310EFE4028D5844BF80DAAE6CB19BC"
+              "node": "K2Node_CallFunction_5",
+              "pin_id": "1CA1736046F383A27C14B799BCCC89B2"
             }
           ]
         },
         {
-          "id": "40D1B42D41E78A4F24AC498FEB900545",
+          "id": "33445365458808FF4A4B61A6F4C2EEF4",
           "name": "else",
           "friendly_name": "false",
           "direction": "output",
@@ -256,422 +256,12 @@
       ]
     },
     {
-      "name": "K2Node_VariableGet_1",
+      "name": "K2Node_VariableGet_10",
       "class": "/Script/BlueprintGraph.K2Node_VariableGet",
-      "guid": "4E617FB14835A3FE495A5AB34026123C",
-      "title": "Get ShadowExecutionResult",
-      "position": {
-        "x": 840,
-        "y": 0
-      },
-      "comment": null,
-      "enabled_state": "Enabled",
-      "is_intermediate": false,
-      "references": {
-        "variable": {
-          "MemberName": "ShadowExecutionResult",
-          "MemberGuid": "14A850D4434EE6BFF8B60C8896D25949",
-          "bSelfContext": true
-        }
-      },
-      "properties": {},
-      "pins": [
-        {
-          "id": "9F603F234AC8CAF4F3E1DB88BA85BF15",
-          "name": "ShadowExecutionResult",
-          "friendly_name": null,
-          "direction": "output",
-          "type": {
-            "category": "name",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": "None",
-          "autogenerated_default_value": "None",
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_PromotableOperator_0",
-              "pin_id": "CD26AD554DFA86C64B07F6BF539A485C"
-            }
-          ]
-        },
-        {
-          "id": "CA6121DB44168E67644A8B80174DAE06",
-          "name": "self",
-          "friendly_name": "Target",
-          "direction": "input",
-          "type": {
-            "category": "object",
-            "sub_category": "",
-            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution.BP_PlayerAction_Execution_C'",
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": true,
-          "orphaned": false,
-          "links": []
-        }
-      ]
-    },
-    {
-      "name": "K2Node_PromotableOperator_0",
-      "class": "/Script/BlueprintGraph.K2Node_PromotableOperator",
-      "guid": "0776377F4743DAF18CE3E7BCE2E5DC20",
-      "title": "K2Node_PromotableOperator",
-      "position": {
-        "x": 1120,
-        "y": 0
-      },
-      "comment": null,
-      "enabled_state": "Enabled",
-      "is_intermediate": false,
-      "references": {
-        "function": {
-          "MemberParent": "/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",
-          "MemberName": "EqualEqual_NameName"
-        }
-      },
-      "properties": {},
-      "pins": [
-        {
-          "id": "CD26AD554DFA86C64B07F6BF539A485C",
-          "name": "A",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "name",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_VariableGet_1",
-              "pin_id": "9F603F234AC8CAF4F3E1DB88BA85BF15"
-            }
-          ]
-        },
-        {
-          "id": "15A53CC245AAF82E74BC579EE01E2DFC",
-          "name": "B",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "string",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_CallFunction_0",
-              "pin_id": "7C2E8FDA47B1EB62BC1E0C9EC56A3F13"
-            }
-          ]
-        },
-        {
-          "id": "19580035483EC8BDD4800BA0DBDDF276",
-          "name": "ReturnValue",
-          "friendly_name": null,
-          "direction": "output",
-          "type": {
-            "category": "bool",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_IfThenElse_1",
-              "pin_id": "2DFA678546B706F02C9152A813A7502C"
-            }
-          ]
-        },
-        {
-          "id": "630B09FF4CEB8E532C941CADDE87702F",
-          "name": "ErrorTolerance",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": true,
-          "orphaned": false,
-          "links": []
-        }
-      ]
-    },
-    {
-      "name": "K2Node_CallFunction_0",
-      "class": "/Script/BlueprintGraph.K2Node_CallFunction",
-      "guid": "2443C14449C2B5DB215772AFC03C80EF",
-      "title": "MakeLiteralString",
-      "position": {
-        "x": 1400,
-        "y": 0
-      },
-      "comment": null,
-      "enabled_state": "Enabled",
-      "is_intermediate": false,
-      "references": {
-        "function": {
-          "MemberParent": "/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",
-          "MemberName": "MakeLiteralString"
-        }
-      },
-      "properties": {},
-      "pins": [
-        {
-          "id": "11BB64634D998439362D09AA37A6C57A",
-          "name": "self",
-          "friendly_name": "Target",
-          "direction": "input",
-          "type": {
-            "category": "object",
-            "sub_category": "",
-            "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": "/Script/Engine.Default__KismetSystemLibrary",
-          "hidden": true,
-          "orphaned": false,
-          "links": []
-        },
-        {
-          "id": "7F6B988144D9ACD25387ECB022A6A3BE",
-          "name": "Value",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "string",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": "Cancelled",
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": []
-        },
-        {
-          "id": "7C2E8FDA47B1EB62BC1E0C9EC56A3F13",
-          "name": "ReturnValue",
-          "friendly_name": null,
-          "direction": "output",
-          "type": {
-            "category": "string",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_PromotableOperator_0",
-              "pin_id": "15A53CC245AAF82E74BC579EE01E2DFC"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "K2Node_IfThenElse_1",
-      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
-      "guid": "97C9ADAC41361F3403557F8C9391AA16",
-      "title": "Branch",
-      "position": {
-        "x": 1680,
-        "y": 0
-      },
-      "comment": null,
-      "enabled_state": "Enabled",
-      "is_intermediate": false,
-      "references": {},
-      "properties": {},
-      "pins": [
-        {
-          "id": "B3310EFE4028D5844BF80DAAE6CB19BC",
-          "name": "execute",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "exec",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_IfThenElse_0",
-              "pin_id": "7A06F83849B3D7E2DE620BAFED3E58EC"
-            }
-          ]
-        },
-        {
-          "id": "2DFA678546B706F02C9152A813A7502C",
-          "name": "Condition",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "bool",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": "true",
-          "autogenerated_default_value": "true",
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_PromotableOperator_0",
-              "pin_id": "19580035483EC8BDD4800BA0DBDDF276"
-            }
-          ]
-        },
-        {
-          "id": "19B0D49347D31C5735FBBF80FADFE0D1",
-          "name": "then",
-          "friendly_name": "true",
-          "direction": "output",
-          "type": {
-            "category": "exec",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_IfThenElse_2",
-              "pin_id": "CC5A9A6A455F2F3A1376758EFFC7D220"
-            }
-          ]
-        },
-        {
-          "id": "13AB19294F6B1099C6C2309FF7170C63",
-          "name": "else",
-          "friendly_name": "false",
-          "direction": "output",
-          "type": {
-            "category": "exec",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": []
-        }
-      ]
-    },
-    {
-      "name": "K2Node_VariableGet_2",
-      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
-      "guid": "EA605BDC4CE4412C3DFF689898912291",
+      "guid": "3503951E4D393E950483F7B882513DCF",
       "title": "Get OwnerPawn",
       "position": {
-        "x": 1960,
+        "x": 840,
         "y": 0
       },
       "comment": null,
@@ -687,7 +277,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "0F296E834EE407C9A6D52584A61BE5D1",
+          "id": "04A231AE4F2D7CF332B1CC97EAD2ECE7",
           "name": "OwnerPawn",
           "friendly_name": null,
           "direction": "output",
@@ -708,17 +298,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_3",
-              "pin_id": "012C493546B28E58C76E61B9A91A8FFF"
-            },
-            {
-              "node": "K2Node_Message_0",
-              "pin_id": "2C91A736488F5D754C197FB32F4671B3"
+              "node": "K2Node_VariableGet_11",
+              "pin_id": "700DA88244F27EFBA3B632AF759BD4A3"
             }
           ]
         },
         {
-          "id": "283E9A48488AE800DD8520817BC7CF66",
+          "id": "0FD4A1B84EE09C24D8CFA48D91F97DBC",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -742,12 +328,12 @@
       ]
     },
     {
-      "name": "K2Node_VariableGet_3",
+      "name": "K2Node_VariableGet_11",
       "class": "/Script/BlueprintGraph.K2Node_VariableGet",
-      "guid": "A4E7EC2548181EACA1CD7F9A8745B6A3",
+      "guid": "CAB6A30C4E198D7F0DC1CE99DD1C7888",
       "title": "Get ContextualAnimSceneActor",
       "position": {
-        "x": 2240,
+        "x": 1120,
         "y": 0
       },
       "comment": null,
@@ -762,7 +348,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "C31B68B6442CA3AAC408E692107AC894",
+          "id": "117E5D854558F129708D66943A089C87",
           "name": "ContextualAnimSceneActor",
           "friendly_name": null,
           "direction": "output",
@@ -783,17 +369,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_CallFunction_1",
-              "pin_id": "7964F95F4959610AC14E4890CE24F0AB"
-            },
-            {
-              "node": "K2Node_CallFunction_2",
-              "pin_id": "9A95684D4A7C58F97E45648EFC711BFF"
+              "node": "K2Node_CallFunction_5",
+              "pin_id": "FB7C772948621D206E85BBB2A5014048"
             }
           ]
         },
         {
-          "id": "012C493546B28E58C76E61B9A91A8FFF",
+          "id": "700DA88244F27EFBA3B632AF759BD4A3",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -814,20 +396,20 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_2",
-              "pin_id": "0F296E834EE407C9A6D52584A61BE5D1"
+              "node": "K2Node_VariableGet_10",
+              "pin_id": "04A231AE4F2D7CF332B1CC97EAD2ECE7"
             }
           ]
         }
       ]
     },
     {
-      "name": "K2Node_CallFunction_1",
+      "name": "K2Node_CallFunction_5",
       "class": "/Script/BlueprintGraph.K2Node_CallFunction",
-      "guid": "B18AFA1E4FA4D2899433928F5B08E72D",
-      "title": "IsInActiveScene",
+      "guid": "CF06013E4AD69754A9886E81468B077C",
+      "title": "IsOwnedShadowParticipant",
       "position": {
-        "x": 2520,
+        "x": 1400,
         "y": 0
       },
       "comment": null,
@@ -835,85 +417,15 @@
       "is_intermediate": false,
       "references": {
         "function": {
-          "MemberParent": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
-          "MemberName": "IsInActiveScene"
+          "MemberName": "IsOwnedShadowParticipant",
+          "MemberGuid": "004D464E44A27450BD4819A82D376197",
+          "bSelfContext": true
         }
       },
       "properties": {},
       "pins": [
         {
-          "id": "7964F95F4959610AC14E4890CE24F0AB",
-          "name": "self",
-          "friendly_name": "Target",
-          "direction": "input",
-          "type": {
-            "category": "object",
-            "sub_category": "",
-            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_VariableGet_3",
-              "pin_id": "C31B68B6442CA3AAC408E692107AC894"
-            }
-          ]
-        },
-        {
-          "id": "9ACAF6B34B297AECB9A8D399D05E7B2A",
-          "name": "ReturnValue",
-          "friendly_name": null,
-          "direction": "output",
-          "type": {
-            "category": "bool",
-            "sub_category": "",
-            "sub_category_object": null,
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": "false",
-          "autogenerated_default_value": "false",
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_IfThenElse_2",
-              "pin_id": "F57032044990B685664AEEB4EF2A248A"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "K2Node_IfThenElse_2",
-      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
-      "guid": "0940250F4585D2FC7B6AF6975EC9E7D3",
-      "title": "Branch",
-      "position": {
-        "x": 2800,
-        "y": 0
-      },
-      "comment": null,
-      "enabled_state": "Enabled",
-      "is_intermediate": false,
-      "references": {},
-      "properties": {},
-      "pins": [
-        {
-          "id": "CC5A9A6A455F2F3A1376758EFFC7D220",
+          "id": "1CA1736046F383A27C14B799BCCC89B2",
           "name": "execute",
           "friendly_name": null,
           "direction": "input",
@@ -934,13 +446,160 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_1",
-              "pin_id": "19B0D49347D31C5735FBBF80FADFE0D1"
+              "node": "K2Node_IfThenElse_3",
+              "pin_id": "EC68854248F247AB52DC6B995EE66300"
             }
           ]
         },
         {
-          "id": "F57032044990B685664AEEB4EF2A248A",
+          "id": "BB28C83344AC4CAD562BF2B89E74BEC7",
+          "name": "then",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_4",
+              "pin_id": "1B2A0BEA4EDCB84A02BC0BA47784C810"
+            }
+          ]
+        },
+        {
+          "id": "CC3985A64520719D3F91AB959E093E7F",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "self",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "FB7C772948621D206E85BBB2A5014048",
+          "name": "SceneComponent",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_11",
+              "pin_id": "117E5D854558F129708D66943A089C87"
+            }
+          ]
+        },
+        {
+          "id": "69DD977B4CB35F22418FC3816777D719",
+          "name": "Active",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_4",
+              "pin_id": "2F5FC12A4FDB0B32956D9CAE9C1C42F0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_IfThenElse_4",
+      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "guid": "7ECB2EA946B800F0030ECE88142ABF2A",
+      "title": "Branch",
+      "position": {
+        "x": 1680,
+        "y": 0
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {},
+      "properties": {},
+      "pins": [
+        {
+          "id": "1B2A0BEA4EDCB84A02BC0BA47784C810",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_5",
+              "pin_id": "BB28C83344AC4CAD562BF2B89E74BEC7"
+            }
+          ]
+        },
+        {
+          "id": "2F5FC12A4FDB0B32956D9CAE9C1C42F0",
           "name": "Condition",
           "friendly_name": null,
           "direction": "input",
@@ -961,13 +620,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_CallFunction_1",
-              "pin_id": "9ACAF6B34B297AECB9A8D399D05E7B2A"
+              "node": "K2Node_CallFunction_5",
+              "pin_id": "69DD977B4CB35F22418FC3816777D719"
             }
           ]
         },
         {
-          "id": "4B1BFBAB493A0B99A9F55FB424C18E5C",
+          "id": "2E6A004B4DD7BA4671C3B4AB98B145F0",
           "name": "then",
           "friendly_name": "true",
           "direction": "output",
@@ -988,13 +647,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_CallFunction_2",
-              "pin_id": "63C4ED664BD566099CDA2B879B8521D1"
+              "node": "K2Node_CallFunction_6",
+              "pin_id": "AE160D2E43DE1EB40DC55A86C325D41D"
             }
           ]
         },
         {
-          "id": "4C84B7C5436A59D62B1CE48EA5973398",
+          "id": "A96DDE734BAAB319676A2EB924410DFD",
           "name": "else",
           "friendly_name": "false",
           "direction": "output",
@@ -1015,20 +674,168 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_MacroInstance_0",
-              "pin_id": "73E801B246B04B1C84604A911A2F42C5"
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "5866AD3E4998DCEBF53DCDBD74E66607"
             }
           ]
         }
       ]
     },
     {
-      "name": "K2Node_CallFunction_2",
+      "name": "K2Node_VariableGet_12",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "9A00C6F64BE73DCC2B92569A6C57588F",
+      "title": "Get OwnerPawn",
+      "position": {
+        "x": 1960,
+        "y": 0
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberName": "OwnerPawn",
+          "MemberGuid": "75F09F924D908F719DD9F5B644C1DA4A",
+          "bSelfContext": true
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "0BFF628C44795086EF4EEE85E70C2E44",
+          "name": "OwnerPawn",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase.BP_PlayerBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_13",
+              "pin_id": "5C3655854AEFE982B26B319F24256B35"
+            }
+          ]
+        },
+        {
+          "id": "D5EF571B4A293B3EDF48F2A1A92B143E",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase.BP_PlayerActionBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_13",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "566F5458496191F6437F13BCE1A338B2",
+      "title": "Get ContextualAnimSceneActor",
+      "position": {
+        "x": 2240,
+        "y": 0
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase.BP_PlayerBase_C'",
+          "MemberName": "ContextualAnimSceneActor"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "5869F100430212A779BA838D1F9160DD",
+          "name": "ContextualAnimSceneActor",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_6",
+              "pin_id": "11380AA946D96910A82761BDB2D2632D"
+            }
+          ]
+        },
+        {
+          "id": "5C3655854AEFE982B26B319F24256B35",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase.BP_PlayerBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_12",
+              "pin_id": "0BFF628C44795086EF4EEE85E70C2E44"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_CallFunction_6",
       "class": "/Script/BlueprintGraph.K2Node_CallFunction",
-      "guid": "64FAF43E4805581FF46D618FB8ED1125",
+      "guid": "CB06D0AD4E7AAC14800D069FEC89713F",
       "title": "EarlyOutContextualAnimScene",
       "position": {
-        "x": 3080,
+        "x": 2520,
         "y": 0
       },
       "comment": null,
@@ -1043,7 +850,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "63C4ED664BD566099CDA2B879B8521D1",
+          "id": "AE160D2E43DE1EB40DC55A86C325D41D",
           "name": "execute",
           "friendly_name": null,
           "direction": "input",
@@ -1064,13 +871,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_2",
-              "pin_id": "4B1BFBAB493A0B99A9F55FB424C18E5C"
+              "node": "K2Node_IfThenElse_4",
+              "pin_id": "2E6A004B4DD7BA4671C3B4AB98B145F0"
             }
           ]
         },
         {
-          "id": "79975BC64077A3E6DD94A4B3ECA2A477",
+          "id": "B412C78949DEDAB112AFB0950AF04342",
           "name": "then",
           "friendly_name": null,
           "direction": "output",
@@ -1091,13 +898,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_MacroInstance_0",
-              "pin_id": "73E801B246B04B1C84604A911A2F42C5"
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "5866AD3E4998DCEBF53DCDBD74E66607"
             }
           ]
         },
         {
-          "id": "9A95684D4A7C58F97E45648EFC711BFF",
+          "id": "11380AA946D96910A82761BDB2D2632D",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -1118,13 +925,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_3",
-              "pin_id": "C31B68B6442CA3AAC408E692107AC894"
+              "node": "K2Node_VariableGet_13",
+              "pin_id": "5869F100430212A779BA838D1F9160DD"
             }
           ]
         },
         {
-          "id": "CAB6C31C47617D54A5B39A9CDE6EB008",
+          "id": "4118101643EF0625CAE627AB8DCDD960",
           "name": "bStopEveryone",
           "friendly_name": null,
           "direction": "input",
@@ -1148,12 +955,12 @@
       ]
     },
     {
-      "name": "K2Node_VariableGet_4",
+      "name": "K2Node_VariableGet_14",
       "class": "/Script/BlueprintGraph.K2Node_VariableGet",
-      "guid": "AC0C91DA4D6597D9B570EC812B56B42A",
+      "guid": "66FF756446F27F06B0054CBAF0DBD09D",
       "title": "Get ShadowRequestTarget",
       "position": {
-        "x": 3080,
+        "x": 1960,
         "y": 0
       },
       "comment": null,
@@ -1169,7 +976,7 @@
       "properties": {},
       "pins": [
         {
-          "id": "C97D49EA46E663AFFA4F92A7283324D5",
+          "id": "429011484DDD3FDD85F3E08472C00F2E",
           "name": "ShadowRequestTarget",
           "friendly_name": null,
           "direction": "output",
@@ -1190,17 +997,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_MacroInstance_0",
-              "pin_id": "A3F408154E5DFD2522A32A99AE3EEF15"
-            },
-            {
-              "node": "K2Node_Message_0",
-              "pin_id": "467353884ADCB9E964FDE1BD370DCEFF"
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "5E5467544A1D19D31C202E8CC08C112C"
             }
           ]
         },
         {
-          "id": "B32DAE4642550E2C3FCCCBAC53E2ECB8",
+          "id": "E8099BB44FB2804A7CF0E7BB870BDD3E",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -1224,29 +1027,25 @@
       ]
     },
     {
-      "name": "K2Node_MacroInstance_0",
-      "class": "/Script/BlueprintGraph.K2Node_MacroInstance",
-      "guid": "3BDB3F31473D811AA49D4E972AD25899",
-      "title": "Macro /Script/Engine.EdGraph'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:IsValid'",
+      "name": "K2Node_DynamicCast_0",
+      "class": "/Script/BlueprintGraph.K2Node_DynamicCast",
+      "guid": "D05CE3964563E163E3B59AB60E8D2CB1",
+      "title": "Cast To /Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
       "position": {
-        "x": 3360,
+        "x": 2240,
         "y": 0
       },
       "comment": null,
       "enabled_state": "Enabled",
       "is_intermediate": false,
-      "references": {
-        "macro": {
-          "MacroGraph": "/Script/Engine.EdGraph'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros:IsValid'",
-          "GraphBlueprint": "/Script/Engine.Blueprint'/Engine/EditorBlueprintResources/StandardMacros.StandardMacros'",
-          "GraphGuid": "64422BCD430703FF5CAEA8B79A32AA65"
-        }
+      "references": {},
+      "properties": {
+        "TargetType": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'"
       },
-      "properties": {},
       "pins": [
         {
-          "id": "73E801B246B04B1C84604A911A2F42C5",
-          "name": "exec",
+          "id": "5866AD3E4998DCEBF53DCDBD74E66607",
+          "name": "execute",
           "friendly_name": null,
           "direction": "input",
           "type": {
@@ -1266,45 +1065,18 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_IfThenElse_2",
-              "pin_id": "4C84B7C5436A59D62B1CE48EA5973398"
+              "node": "K2Node_IfThenElse_4",
+              "pin_id": "A96DDE734BAAB319676A2EB924410DFD"
             },
             {
-              "node": "K2Node_CallFunction_2",
-              "pin_id": "79975BC64077A3E6DD94A4B3ECA2A477"
+              "node": "K2Node_CallFunction_6",
+              "pin_id": "B412C78949DEDAB112AFB0950AF04342"
             }
           ]
         },
         {
-          "id": "A3F408154E5DFD2522A32A99AE3EEF15",
-          "name": "InputObject",
-          "friendly_name": null,
-          "direction": "input",
-          "type": {
-            "category": "object",
-            "sub_category": "",
-            "sub_category_object": "/Script/CoreUObject.Class'/Script/CoreUObject.Object'",
-            "container": null,
-            "is_reference": false,
-            "is_const": false,
-            "is_weak_pointer": false,
-            "is_uobject_wrapper": false
-          },
-          "default_value": null,
-          "autogenerated_default_value": null,
-          "default_object": null,
-          "hidden": false,
-          "orphaned": false,
-          "links": [
-            {
-              "node": "K2Node_VariableGet_4",
-              "pin_id": "C97D49EA46E663AFFA4F92A7283324D5"
-            }
-          ]
-        },
-        {
-          "id": "6AA5A3C14A597F29E38B8CAD449B77B3",
-          "name": "Is Valid",
+          "id": "6E13A7BF4437076B21FF20AE6E4A2990",
+          "name": "then",
           "friendly_name": null,
           "direction": "output",
           "type": {
@@ -1324,15 +1096,859 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_Message_0",
-              "pin_id": "D8D828224D9C116D0AD90486E04AE80A"
+              "node": "K2Node_CallFunction_7",
+              "pin_id": "19EA964243FCE02F3183BC9CAFDCA4C8"
             }
           ]
         },
         {
-          "id": "AF4591764C97F60F8A7DF198DF196D51",
-          "name": "Is Not Valid",
+          "id": "500352D34D58FAFAAEA4FEAF482709DB",
+          "name": "CastFailed",
           "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableSet_1",
+              "pin_id": "47FC53C04A1CA581DB477C9803E8B0C9"
+            }
+          ]
+        },
+        {
+          "id": "5E5467544A1D19D31C202E8CC08C112C",
+          "name": "Object",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/CoreUObject.Object'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_14",
+              "pin_id": "429011484DDD3FDD85F3E08472C00F2E"
+            }
+          ]
+        },
+        {
+          "id": "A8DB310C4920E01EBE4A828346F7A3CC",
+          "name": "AsBP Enemy Base",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_15",
+              "pin_id": "019D9F854556C01FC151E78FA4380E7A"
+            },
+            {
+              "node": "K2Node_VariableGet_16",
+              "pin_id": "FDB7DCEF48200249E2326E97A296355D"
+            },
+            {
+              "node": "K2Node_VariableGet_18",
+              "pin_id": "E942EE864E31A814268565B7FD004638"
+            },
+            {
+              "node": "K2Node_Message_1",
+              "pin_id": "A7565C5142AF6B5FA69797AC2A0D81B6"
+            }
+          ]
+        },
+        {
+          "id": "66407C024727E61D05E1F9B4E14C7ABB",
+          "name": "bSuccess",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_15",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "3AB6061C467F8AD23CFD2080762AFFF9",
+      "title": "Get ContextualAnimSceneActor",
+      "position": {
+        "x": 2520,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "MemberName": "ContextualAnimSceneActor"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "C4E18C6A48A20B538A5260823DF2A13E",
+          "name": "ContextualAnimSceneActor",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_7",
+              "pin_id": "4663C3E24EBAB56D9FEB5BA820558818"
+            }
+          ]
+        },
+        {
+          "id": "019D9F854556C01FC151E78FA4380E7A",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_CallFunction_7",
+      "class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "guid": "A4583A024E87FD0DC549719272E52992",
+      "title": "IsOwnedShadowParticipant",
+      "position": {
+        "x": 2800,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "function": {
+          "MemberName": "IsOwnedShadowParticipant",
+          "MemberGuid": "004D464E44A27450BD4819A82D376197",
+          "bSelfContext": true
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "19EA964243FCE02F3183BC9CAFDCA4C8",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "6E13A7BF4437076B21FF20AE6E4A2990"
+            }
+          ]
+        },
+        {
+          "id": "E1DE108F441EFC16044D69B0B808A10D",
+          "name": "then",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_5",
+              "pin_id": "DB752BE349DBAE70FF58EDBF9ACFE8AF"
+            }
+          ]
+        },
+        {
+          "id": "C16EF6BE42C621323BB763A8F61BFBD1",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "self",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "4663C3E24EBAB56D9FEB5BA820558818",
+          "name": "SceneComponent",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_15",
+              "pin_id": "C4E18C6A48A20B538A5260823DF2A13E"
+            }
+          ]
+        },
+        {
+          "id": "9CFA64F242D438A79F7AF28D9B26CB1F",
+          "name": "Active",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_5",
+              "pin_id": "AC3D3DCA49C774ADC698FD9A6F683B71"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_IfThenElse_5",
+      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "guid": "9B3F66414FDDB243F2AACC9B4BF5297B",
+      "title": "Branch",
+      "position": {
+        "x": 3080,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {},
+      "properties": {},
+      "pins": [
+        {
+          "id": "DB752BE349DBAE70FF58EDBF9ACFE8AF",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_7",
+              "pin_id": "E1DE108F441EFC16044D69B0B808A10D"
+            }
+          ]
+        },
+        {
+          "id": "AC3D3DCA49C774ADC698FD9A6F683B71",
+          "name": "Condition",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "true",
+          "autogenerated_default_value": "true",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_7",
+              "pin_id": "9CFA64F242D438A79F7AF28D9B26CB1F"
+            }
+          ]
+        },
+        {
+          "id": "54BA7CC749ABCBEC4500BC8B7914437B",
+          "name": "then",
+          "friendly_name": "true",
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_8",
+              "pin_id": "B5409CFD4C664855AA2C96850C76CF76"
+            }
+          ]
+        },
+        {
+          "id": "A69D6AD5434C72333D3842A5A79AC9DA",
+          "name": "else",
+          "friendly_name": "false",
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_6",
+              "pin_id": "BAD17D1042E4F0B65DF683B748135BBA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_16",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "9A47BBC84E86C63190C89DBCA10C56DC",
+      "title": "Get ContextualAnimSceneActor",
+      "position": {
+        "x": 3360,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "MemberName": "ContextualAnimSceneActor"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "21BB8E14405E2825F7ED219E35CEFB84",
+          "name": "ContextualAnimSceneActor",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_8",
+              "pin_id": "552703684DF46E295AAE29984B75453C"
+            }
+          ]
+        },
+        {
+          "id": "FDB7DCEF48200249E2326E97A296355D",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_CallFunction_8",
+      "class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "guid": "B47A921D4EFDED49D05D2593F5A725AA",
+      "title": "EarlyOutContextualAnimScene",
+      "position": {
+        "x": 3640,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "function": {
+          "MemberParent": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+          "MemberName": "EarlyOutContextualAnimScene"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "B5409CFD4C664855AA2C96850C76CF76",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_5",
+              "pin_id": "54BA7CC749ABCBEC4500BC8B7914437B"
+            }
+          ]
+        },
+        {
+          "id": "4CF3C24C4F79854198EC3BA0B4FCB190",
+          "name": "then",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_6",
+              "pin_id": "BAD17D1042E4F0B65DF683B748135BBA"
+            }
+          ]
+        },
+        {
+          "id": "552703684DF46E295AAE29984B75453C",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneActorComponent'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_16",
+              "pin_id": "21BB8E14405E2825F7ED219E35CEFB84"
+            }
+          ]
+        },
+        {
+          "id": "CBDB60D14360ECEC6E3C16925CD87C83",
+          "name": "bStopEveryone",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "true",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_17",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "00FDA3EF4CD280010E4166A9B5883F5B",
+      "title": "Get bOwnsShadowEnemyExecution",
+      "position": {
+        "x": 3360,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberName": "bOwnsShadowEnemyExecution",
+          "MemberGuid": "CCE13D4247A7FD1237AF3D96B4BBB9B3",
+          "bSelfContext": true
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "96862FEE4B0DC7ADAA64579C73B7F26C",
+          "name": "bOwnsShadowEnemyExecution",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_6",
+              "pin_id": "3B93FDA644C95301FACBAC8012E489C4"
+            }
+          ]
+        },
+        {
+          "id": "99445B4B482A882B2515CBA52D63A192",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution.BP_PlayerAction_Execution_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_IfThenElse_6",
+      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "guid": "ADFDA9BB4F320FCA1EAC5B9863B03289",
+      "title": "Branch",
+      "position": {
+        "x": 3640,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {},
+      "properties": {},
+      "pins": [
+        {
+          "id": "BAD17D1042E4F0B65DF683B748135BBA",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_5",
+              "pin_id": "A69D6AD5434C72333D3842A5A79AC9DA"
+            },
+            {
+              "node": "K2Node_CallFunction_8",
+              "pin_id": "4CF3C24C4F79854198EC3BA0B4FCB190"
+            }
+          ]
+        },
+        {
+          "id": "3B93FDA644C95301FACBAC8012E489C4",
+          "name": "Condition",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "true",
+          "autogenerated_default_value": "true",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_17",
+              "pin_id": "96862FEE4B0DC7ADAA64579C73B7F26C"
+            }
+          ]
+        },
+        {
+          "id": "5F22D65640009875A9A0ECAF206DAB2F",
+          "name": "then",
+          "friendly_name": "true",
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableSet_0",
+              "pin_id": "9EEB1757407EA060D510D49389EB2DFB"
+            }
+          ]
+        },
+        {
+          "id": "1D1A00E84E862070E0A9EE931864A5FA",
+          "name": "else",
+          "friendly_name": "false",
           "direction": "output",
           "type": {
             "category": "exec",
@@ -1354,28 +1970,28 @@
       ]
     },
     {
-      "name": "K2Node_Message_0",
-      "class": "/Script/BlueprintGraph.K2Node_Message",
-      "guid": "3CB695D34F08FDD474DE088D3DA36F85",
-      "title": "K2Node_Message",
+      "name": "K2Node_VariableSet_0",
+      "class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "guid": "BC1BD3F4498C737CDEAAC090741E52BB",
+      "title": "Set bOwnsShadowEnemyExecution",
       "position": {
-        "x": 3640,
+        "x": 3920,
         "y": 200
       },
       "comment": null,
       "enabled_state": "Enabled",
       "is_intermediate": false,
       "references": {
-        "function": {
-          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Shared/Core/Interfaces/BPI_CombatTargetable.BPI_CombatTargetable_C'",
-          "MemberName": "BPI_OnExecutionCanceled",
-          "MemberGuid": "63F873934D9950FFCD4A8598528566B9"
+        "variable": {
+          "MemberName": "bOwnsShadowEnemyExecution",
+          "MemberGuid": "CCE13D4247A7FD1237AF3D96B4BBB9B3",
+          "bSelfContext": true
         }
       },
       "properties": {},
       "pins": [
         {
-          "id": "D8D828224D9C116D0AD90486E04AE80A",
+          "id": "9EEB1757407EA060D510D49389EB2DFB",
           "name": "execute",
           "friendly_name": null,
           "direction": "input",
@@ -1396,13 +2012,523 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_MacroInstance_0",
-              "pin_id": "6AA5A3C14A597F29E38B8CAD449B77B3"
+              "node": "K2Node_IfThenElse_6",
+              "pin_id": "5F22D65640009875A9A0ECAF206DAB2F"
             }
           ]
         },
         {
-          "id": "5128282048143DA94CF8FB9E9B1B4108",
+          "id": "868CF0F94EA5C8DA620A3A8EE1016B48",
+          "name": "then",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_7",
+              "pin_id": "E169B002468B5C2635D58688D96B4CA0"
+            }
+          ]
+        },
+        {
+          "id": "2E0CC4E64CB72DA758305AA16119F209",
+          "name": "bOwnsShadowEnemyExecution",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "2892691A41E618F0720B25B586B6D8F7",
+          "name": "Output_Get",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "F23380854E675C611B3E19B7FB398F75",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution.BP_PlayerAction_Execution_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_18",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "E00BE29943B0300395A20C976AC6C984",
+      "title": "Get bIsDead",
+      "position": {
+        "x": 4200,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "MemberName": "bIsDead",
+          "MemberGuid": "A69C2053404BFDEF034D2BA87195BF50"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "B8CCD2FF48902AB39FF128A4EB21160D",
+          "name": "bIsDead",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_9",
+              "pin_id": "536F7FE847C5976007A7A794C266B704"
+            }
+          ]
+        },
+        {
+          "id": "E942EE864E31A814268565B7FD004638",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_CallFunction_9",
+      "class": "/Script/BlueprintGraph.K2Node_CallFunction",
+      "guid": "C443CDCE4374482C0BE139B0E6E90D20",
+      "title": "Not_PreBool",
+      "position": {
+        "x": 4480,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "function": {
+          "MemberParent": "/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",
+          "MemberName": "Not_PreBool"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "C6BFAF2A4A805A3C8ECE61B91E9635CD",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": "/Script/Engine.Default__KismetMathLibrary",
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "536F7FE847C5976007A7A794C266B704",
+          "name": "A",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableGet_18",
+              "pin_id": "B8CCD2FF48902AB39FF128A4EB21160D"
+            }
+          ]
+        },
+        {
+          "id": "3D1DD2E54DE79E34821F19A69AA89043",
+          "name": "ReturnValue",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_7",
+              "pin_id": "8C881C53468A96C91DEF2AA34FCD3652"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_IfThenElse_7",
+      "class": "/Script/BlueprintGraph.K2Node_IfThenElse",
+      "guid": "307A7E8640BB2E47268ED4A5692F848E",
+      "title": "Branch",
+      "position": {
+        "x": 4760,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {},
+      "properties": {},
+      "pins": [
+        {
+          "id": "E169B002468B5C2635D58688D96B4CA0",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_VariableSet_0",
+              "pin_id": "868CF0F94EA5C8DA620A3A8EE1016B48"
+            }
+          ]
+        },
+        {
+          "id": "8C881C53468A96C91DEF2AA34FCD3652",
+          "name": "Condition",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "true",
+          "autogenerated_default_value": "true",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_CallFunction_9",
+              "pin_id": "3D1DD2E54DE79E34821F19A69AA89043"
+            }
+          ]
+        },
+        {
+          "id": "16924A7E46E57DC1E0783D820E6A29DC",
+          "name": "then",
+          "friendly_name": "true",
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_Message_1",
+              "pin_id": "B6A079BC4D6CC809E905A4A7F5A3218F"
+            }
+          ]
+        },
+        {
+          "id": "B41EF4A6490088F72658F98C07AA7E09",
+          "name": "else",
+          "friendly_name": "false",
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableGet_19",
+      "class": "/Script/BlueprintGraph.K2Node_VariableGet",
+      "guid": "D54E5C4A437C809D828BFE91C77C44C6",
+      "title": "Get OwnerPawn",
+      "position": {
+        "x": 5040,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberName": "OwnerPawn",
+          "MemberGuid": "75F09F924D908F719DD9F5B644C1DA4A",
+          "bSelfContext": true
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "D449AD664CCE793221DF64BB51BDAC97",
+          "name": "OwnerPawn",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase.BP_PlayerBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_Message_1",
+              "pin_id": "D8ECCC2F408F20615E76BA9FB5AB5931"
+            }
+          ]
+        },
+        {
+          "id": "3C4DA64F4D6DF60F07D0429CE6BA1031",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase.BP_PlayerActionBase_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
+        }
+      ]
+    },
+    {
+      "name": "K2Node_Message_1",
+      "class": "/Script/BlueprintGraph.K2Node_Message",
+      "guid": "AB558381457D91BF6CA54EA8FD096540",
+      "title": "K2Node_Message",
+      "position": {
+        "x": 5320,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "function": {
+          "MemberParent": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Shared/Core/Interfaces/BPI_CombatTargetable.BPI_CombatTargetable_C'",
+          "MemberName": "BPI_OnExecutionCanceled",
+          "MemberGuid": "63F873934D9950FFCD4A8598528566B9"
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "B6A079BC4D6CC809E905A4A7F5A3218F",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_IfThenElse_7",
+              "pin_id": "16924A7E46E57DC1E0783D820E6A29DC"
+            }
+          ]
+        },
+        {
+          "id": "76B7EBBF4ED3D842404C32A2AAC65609",
           "name": "then",
           "friendly_name": null,
           "direction": "output",
@@ -1424,7 +2550,7 @@
           "links": []
         },
         {
-          "id": "467353884ADCB9E964FDE1BD370DCEFF",
+          "id": "A7565C5142AF6B5FA69797AC2A0D81B6",
           "name": "self",
           "friendly_name": "Target",
           "direction": "input",
@@ -1445,13 +2571,13 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_4",
-              "pin_id": "C97D49EA46E663AFFA4F92A7283324D5"
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC"
             }
           ]
         },
         {
-          "id": "2C91A736488F5D754C197FB32F4671B3",
+          "id": "D8ECCC2F408F20615E76BA9FB5AB5931",
           "name": "ExecutingPlayer",
           "friendly_name": null,
           "direction": "input",
@@ -1472,10 +2598,148 @@
           "orphaned": false,
           "links": [
             {
-              "node": "K2Node_VariableGet_2",
-              "pin_id": "0F296E834EE407C9A6D52584A61BE5D1"
+              "node": "K2Node_VariableGet_19",
+              "pin_id": "D449AD664CCE793221DF64BB51BDAC97"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "K2Node_VariableSet_1",
+      "class": "/Script/BlueprintGraph.K2Node_VariableSet",
+      "guid": "AEFDD448482875C9D33598AB04FA67ED",
+      "title": "Set bOwnsShadowEnemyExecution",
+      "position": {
+        "x": 2520,
+        "y": 200
+      },
+      "comment": null,
+      "enabled_state": "Enabled",
+      "is_intermediate": false,
+      "references": {
+        "variable": {
+          "MemberName": "bOwnsShadowEnemyExecution",
+          "MemberGuid": "CCE13D4247A7FD1237AF3D96B4BBB9B3",
+          "bSelfContext": true
+        }
+      },
+      "properties": {},
+      "pins": [
+        {
+          "id": "47FC53C04A1CA581DB477C9803E8B0C9",
+          "name": "execute",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": [
+            {
+              "node": "K2Node_DynamicCast_0",
+              "pin_id": "500352D34D58FAFAAEA4FEAF482709DB"
+            }
+          ]
+        },
+        {
+          "id": "0FC704AB45F8D91DF2D4D9B1F40BC3D6",
+          "name": "then",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "exec",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "A9CFC5F74A32AD5599E1B0BC562AA428",
+          "name": "bOwnsShadowEnemyExecution",
+          "friendly_name": null,
+          "direction": "input",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "5455B1974EFD0AC8415940A3EF8F91CA",
+          "name": "Output_Get",
+          "friendly_name": null,
+          "direction": "output",
+          "type": {
+            "category": "bool",
+            "sub_category": "",
+            "sub_category_object": null,
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": "false",
+          "autogenerated_default_value": "false",
+          "default_object": null,
+          "hidden": false,
+          "orphaned": false,
+          "links": []
+        },
+        {
+          "id": "62C8490E438F2FD20D9B388215C8A5A3",
+          "name": "self",
+          "friendly_name": "Target",
+          "direction": "input",
+          "type": {
+            "category": "object",
+            "sub_category": "",
+            "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution.BP_PlayerAction_Execution_C'",
+            "container": null,
+            "is_reference": false,
+            "is_const": false,
+            "is_weak_pointer": false,
+            "is_uobject_wrapper": false
+          },
+          "default_value": null,
+          "autogenerated_default_value": null,
+          "default_object": null,
+          "hidden": true,
+          "orphaned": false,
+          "links": []
         }
       ]
     }
@@ -1484,40 +2748,170 @@
     {
       "kind": "data",
       "from": {
-        "node": "K2Node_CallFunction_0",
-        "pin_id": "7C2E8FDA47B1EB62BC1E0C9EC56A3F13",
-        "pin_name": "ReturnValue"
+        "node": "K2Node_CallFunction_5",
+        "pin_id": "69DD977B4CB35F22418FC3816777D719",
+        "pin_name": "Active"
       },
       "to": {
-        "node": "K2Node_PromotableOperator_0",
-        "pin_id": "15A53CC245AAF82E74BC579EE01E2DFC",
-        "pin_name": "B"
-      }
-    },
-    {
-      "kind": "data",
-      "from": {
-        "node": "K2Node_CallFunction_1",
-        "pin_id": "9ACAF6B34B297AECB9A8D399D05E7B2A",
-        "pin_name": "ReturnValue"
-      },
-      "to": {
-        "node": "K2Node_IfThenElse_2",
-        "pin_id": "F57032044990B685664AEEB4EF2A248A",
+        "node": "K2Node_IfThenElse_4",
+        "pin_id": "2F5FC12A4FDB0B32956D9CAE9C1C42F0",
         "pin_name": "Condition"
       }
     },
     {
       "kind": "exec",
       "from": {
-        "node": "K2Node_CallFunction_2",
-        "pin_id": "79975BC64077A3E6DD94A4B3ECA2A477",
+        "node": "K2Node_CallFunction_5",
+        "pin_id": "BB28C83344AC4CAD562BF2B89E74BEC7",
         "pin_name": "then"
       },
       "to": {
-        "node": "K2Node_MacroInstance_0",
-        "pin_id": "73E801B246B04B1C84604A911A2F42C5",
-        "pin_name": "exec"
+        "node": "K2Node_IfThenElse_4",
+        "pin_id": "1B2A0BEA4EDCB84A02BC0BA47784C810",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_CallFunction_6",
+        "pin_id": "B412C78949DEDAB112AFB0950AF04342",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "5866AD3E4998DCEBF53DCDBD74E66607",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_CallFunction_7",
+        "pin_id": "9CFA64F242D438A79F7AF28D9B26CB1F",
+        "pin_name": "Active"
+      },
+      "to": {
+        "node": "K2Node_IfThenElse_5",
+        "pin_id": "AC3D3DCA49C774ADC698FD9A6F683B71",
+        "pin_name": "Condition"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_CallFunction_7",
+        "pin_id": "E1DE108F441EFC16044D69B0B808A10D",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_IfThenElse_5",
+        "pin_id": "DB752BE349DBAE70FF58EDBF9ACFE8AF",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_CallFunction_8",
+        "pin_id": "4CF3C24C4F79854198EC3BA0B4FCB190",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_IfThenElse_6",
+        "pin_id": "BAD17D1042E4F0B65DF683B748135BBA",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_CallFunction_9",
+        "pin_id": "3D1DD2E54DE79E34821F19A69AA89043",
+        "pin_name": "ReturnValue"
+      },
+      "to": {
+        "node": "K2Node_IfThenElse_7",
+        "pin_id": "8C881C53468A96C91DEF2AA34FCD3652",
+        "pin_name": "Condition"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC",
+        "pin_name": "AsBP Enemy Base"
+      },
+      "to": {
+        "node": "K2Node_Message_1",
+        "pin_id": "A7565C5142AF6B5FA69797AC2A0D81B6",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC",
+        "pin_name": "AsBP Enemy Base"
+      },
+      "to": {
+        "node": "K2Node_VariableGet_15",
+        "pin_id": "019D9F854556C01FC151E78FA4380E7A",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC",
+        "pin_name": "AsBP Enemy Base"
+      },
+      "to": {
+        "node": "K2Node_VariableGet_16",
+        "pin_id": "FDB7DCEF48200249E2326E97A296355D",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "A8DB310C4920E01EBE4A828346F7A3CC",
+        "pin_name": "AsBP Enemy Base"
+      },
+      "to": {
+        "node": "K2Node_VariableGet_18",
+        "pin_id": "E942EE864E31A814268565B7FD004638",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "500352D34D58FAFAAEA4FEAF482709DB",
+        "pin_name": "CastFailed"
+      },
+      "to": {
+        "node": "K2Node_VariableSet_1",
+        "pin_id": "47FC53C04A1CA581DB477C9803E8B0C9",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "6E13A7BF4437076B21FF20AE6E4A2990",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_7",
+        "pin_id": "19EA964243FCE02F3183BC9CAFDCA4C8",
+        "pin_name": "execute"
       }
     },
     {
@@ -1528,191 +2922,256 @@
         "pin_name": "then"
       },
       "to": {
-        "node": "K2Node_IfThenElse_0",
-        "pin_id": "A9B08320488F281B285B8F87D9CB0D7B",
+        "node": "K2Node_IfThenElse_3",
+        "pin_id": "D25D2920485B5062568192A73C6DC6A5",
         "pin_name": "execute"
       }
     },
     {
       "kind": "exec",
       "from": {
-        "node": "K2Node_IfThenElse_0",
-        "pin_id": "7A06F83849B3D7E2DE620BAFED3E58EC",
+        "node": "K2Node_IfThenElse_3",
+        "pin_id": "EC68854248F247AB52DC6B995EE66300",
         "pin_name": "then"
       },
       "to": {
-        "node": "K2Node_IfThenElse_1",
-        "pin_id": "B3310EFE4028D5844BF80DAAE6CB19BC",
+        "node": "K2Node_CallFunction_5",
+        "pin_id": "1CA1736046F383A27C14B799BCCC89B2",
         "pin_name": "execute"
       }
     },
     {
       "kind": "exec",
       "from": {
-        "node": "K2Node_IfThenElse_1",
-        "pin_id": "19B0D49347D31C5735FBBF80FADFE0D1",
-        "pin_name": "then"
-      },
-      "to": {
-        "node": "K2Node_IfThenElse_2",
-        "pin_id": "CC5A9A6A455F2F3A1376758EFFC7D220",
-        "pin_name": "execute"
-      }
-    },
-    {
-      "kind": "exec",
-      "from": {
-        "node": "K2Node_IfThenElse_2",
-        "pin_id": "4C84B7C5436A59D62B1CE48EA5973398",
+        "node": "K2Node_IfThenElse_4",
+        "pin_id": "A96DDE734BAAB319676A2EB924410DFD",
         "pin_name": "else"
       },
       "to": {
-        "node": "K2Node_MacroInstance_0",
-        "pin_id": "73E801B246B04B1C84604A911A2F42C5",
-        "pin_name": "exec"
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "5866AD3E4998DCEBF53DCDBD74E66607",
+        "pin_name": "execute"
       }
     },
     {
       "kind": "exec",
       "from": {
-        "node": "K2Node_IfThenElse_2",
-        "pin_id": "4B1BFBAB493A0B99A9F55FB424C18E5C",
+        "node": "K2Node_IfThenElse_4",
+        "pin_id": "2E6A004B4DD7BA4671C3B4AB98B145F0",
         "pin_name": "then"
       },
       "to": {
-        "node": "K2Node_CallFunction_2",
-        "pin_id": "63C4ED664BD566099CDA2B879B8521D1",
+        "node": "K2Node_CallFunction_6",
+        "pin_id": "AE160D2E43DE1EB40DC55A86C325D41D",
         "pin_name": "execute"
       }
     },
     {
       "kind": "exec",
       "from": {
-        "node": "K2Node_MacroInstance_0",
-        "pin_id": "6AA5A3C14A597F29E38B8CAD449B77B3",
-        "pin_name": "Is Valid"
+        "node": "K2Node_IfThenElse_5",
+        "pin_id": "A69D6AD5434C72333D3842A5A79AC9DA",
+        "pin_name": "else"
       },
       "to": {
-        "node": "K2Node_Message_0",
-        "pin_id": "D8D828224D9C116D0AD90486E04AE80A",
+        "node": "K2Node_IfThenElse_6",
+        "pin_id": "BAD17D1042E4F0B65DF683B748135BBA",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_IfThenElse_5",
+        "pin_id": "54BA7CC749ABCBEC4500BC8B7914437B",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_8",
+        "pin_id": "B5409CFD4C664855AA2C96850C76CF76",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_IfThenElse_6",
+        "pin_id": "5F22D65640009875A9A0ECAF206DAB2F",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_VariableSet_0",
+        "pin_id": "9EEB1757407EA060D510D49389EB2DFB",
+        "pin_name": "execute"
+      }
+    },
+    {
+      "kind": "exec",
+      "from": {
+        "node": "K2Node_IfThenElse_7",
+        "pin_id": "16924A7E46E57DC1E0783D820E6A29DC",
+        "pin_name": "then"
+      },
+      "to": {
+        "node": "K2Node_Message_1",
+        "pin_id": "B6A079BC4D6CC809E905A4A7F5A3218F",
         "pin_name": "execute"
       }
     },
     {
       "kind": "data",
       "from": {
-        "node": "K2Node_PromotableOperator_0",
-        "pin_id": "19580035483EC8BDD4800BA0DBDDF276",
-        "pin_name": "ReturnValue"
+        "node": "K2Node_VariableGet_10",
+        "pin_id": "04A231AE4F2D7CF332B1CC97EAD2ECE7",
+        "pin_name": "OwnerPawn"
       },
       "to": {
-        "node": "K2Node_IfThenElse_1",
-        "pin_id": "2DFA678546B706F02C9152A813A7502C",
+        "node": "K2Node_VariableGet_11",
+        "pin_id": "700DA88244F27EFBA3B632AF759BD4A3",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_11",
+        "pin_id": "117E5D854558F129708D66943A089C87",
+        "pin_name": "ContextualAnimSceneActor"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_5",
+        "pin_id": "FB7C772948621D206E85BBB2A5014048",
+        "pin_name": "SceneComponent"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_12",
+        "pin_id": "0BFF628C44795086EF4EEE85E70C2E44",
+        "pin_name": "OwnerPawn"
+      },
+      "to": {
+        "node": "K2Node_VariableGet_13",
+        "pin_id": "5C3655854AEFE982B26B319F24256B35",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_13",
+        "pin_id": "5869F100430212A779BA838D1F9160DD",
+        "pin_name": "ContextualAnimSceneActor"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_6",
+        "pin_id": "11380AA946D96910A82761BDB2D2632D",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_14",
+        "pin_id": "429011484DDD3FDD85F3E08472C00F2E",
+        "pin_name": "ShadowRequestTarget"
+      },
+      "to": {
+        "node": "K2Node_DynamicCast_0",
+        "pin_id": "5E5467544A1D19D31C202E8CC08C112C",
+        "pin_name": "Object"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_15",
+        "pin_id": "C4E18C6A48A20B538A5260823DF2A13E",
+        "pin_name": "ContextualAnimSceneActor"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_7",
+        "pin_id": "4663C3E24EBAB56D9FEB5BA820558818",
+        "pin_name": "SceneComponent"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_16",
+        "pin_id": "21BB8E14405E2825F7ED219E35CEFB84",
+        "pin_name": "ContextualAnimSceneActor"
+      },
+      "to": {
+        "node": "K2Node_CallFunction_8",
+        "pin_id": "552703684DF46E295AAE29984B75453C",
+        "pin_name": "self"
+      }
+    },
+    {
+      "kind": "data",
+      "from": {
+        "node": "K2Node_VariableGet_17",
+        "pin_id": "96862FEE4B0DC7ADAA64579C73B7F26C",
+        "pin_name": "bOwnsShadowEnemyExecution"
+      },
+      "to": {
+        "node": "K2Node_IfThenElse_6",
+        "pin_id": "3B93FDA644C95301FACBAC8012E489C4",
         "pin_name": "Condition"
       }
     },
     {
       "kind": "data",
       "from": {
-        "node": "K2Node_VariableGet_0",
-        "pin_id": "E90D646647D0E7A94898598E1E4E0043",
-        "pin_name": "bStartedFromShadowStrike"
+        "node": "K2Node_VariableGet_18",
+        "pin_id": "B8CCD2FF48902AB39FF128A4EB21160D",
+        "pin_name": "bIsDead"
       },
       "to": {
-        "node": "K2Node_IfThenElse_0",
-        "pin_id": "3CD616A54C654D2D80A94E816D205EE2",
-        "pin_name": "Condition"
-      }
-    },
-    {
-      "kind": "data",
-      "from": {
-        "node": "K2Node_VariableGet_1",
-        "pin_id": "9F603F234AC8CAF4F3E1DB88BA85BF15",
-        "pin_name": "ShadowExecutionResult"
-      },
-      "to": {
-        "node": "K2Node_PromotableOperator_0",
-        "pin_id": "CD26AD554DFA86C64B07F6BF539A485C",
+        "node": "K2Node_CallFunction_9",
+        "pin_id": "536F7FE847C5976007A7A794C266B704",
         "pin_name": "A"
       }
     },
     {
       "kind": "data",
       "from": {
-        "node": "K2Node_VariableGet_2",
-        "pin_id": "0F296E834EE407C9A6D52584A61BE5D1",
+        "node": "K2Node_VariableGet_19",
+        "pin_id": "D449AD664CCE793221DF64BB51BDAC97",
         "pin_name": "OwnerPawn"
       },
       "to": {
-        "node": "K2Node_Message_0",
-        "pin_id": "2C91A736488F5D754C197FB32F4671B3",
+        "node": "K2Node_Message_1",
+        "pin_id": "D8ECCC2F408F20615E76BA9FB5AB5931",
         "pin_name": "ExecutingPlayer"
       }
     },
     {
       "kind": "data",
       "from": {
-        "node": "K2Node_VariableGet_2",
-        "pin_id": "0F296E834EE407C9A6D52584A61BE5D1",
-        "pin_name": "OwnerPawn"
+        "node": "K2Node_VariableGet_9",
+        "pin_id": "C25B2E60474798FEBF3912BA918D0AA5",
+        "pin_name": "bStartedFromShadowStrike"
       },
       "to": {
-        "node": "K2Node_VariableGet_3",
-        "pin_id": "012C493546B28E58C76E61B9A91A8FFF",
-        "pin_name": "self"
+        "node": "K2Node_IfThenElse_3",
+        "pin_id": "BFC4FFEE47120CA902D89A8ED695C77C",
+        "pin_name": "Condition"
       }
     },
     {
-      "kind": "data",
+      "kind": "exec",
       "from": {
-        "node": "K2Node_VariableGet_3",
-        "pin_id": "C31B68B6442CA3AAC408E692107AC894",
-        "pin_name": "ContextualAnimSceneActor"
+        "node": "K2Node_VariableSet_0",
+        "pin_id": "868CF0F94EA5C8DA620A3A8EE1016B48",
+        "pin_name": "then"
       },
       "to": {
-        "node": "K2Node_CallFunction_1",
-        "pin_id": "7964F95F4959610AC14E4890CE24F0AB",
-        "pin_name": "self"
-      }
-    },
-    {
-      "kind": "data",
-      "from": {
-        "node": "K2Node_VariableGet_3",
-        "pin_id": "C31B68B6442CA3AAC408E692107AC894",
-        "pin_name": "ContextualAnimSceneActor"
-      },
-      "to": {
-        "node": "K2Node_CallFunction_2",
-        "pin_id": "9A95684D4A7C58F97E45648EFC711BFF",
-        "pin_name": "self"
-      }
-    },
-    {
-      "kind": "data",
-      "from": {
-        "node": "K2Node_VariableGet_4",
-        "pin_id": "C97D49EA46E663AFFA4F92A7283324D5",
-        "pin_name": "ShadowRequestTarget"
-      },
-      "to": {
-        "node": "K2Node_MacroInstance_0",
-        "pin_id": "A3F408154E5DFD2522A32A99AE3EEF15",
-        "pin_name": "InputObject"
-      }
-    },
-    {
-      "kind": "data",
-      "from": {
-        "node": "K2Node_VariableGet_4",
-        "pin_id": "C97D49EA46E663AFFA4F92A7283324D5",
-        "pin_name": "ShadowRequestTarget"
-      },
-      "to": {
-        "node": "K2Node_Message_0",
-        "pin_id": "467353884ADCB9E964FDE1BD370DCEFF",
-        "pin_name": "self"
+        "node": "K2Node_IfThenElse_7",
+        "pin_id": "E169B002468B5C2635D58688D96B4CA0",
+        "pin_name": "execute"
       }
     }
   ]
