@@ -101,6 +101,23 @@
         }
       },
       {
+        "name": "bShadowEnemyResolved",
+        "guid": "6B76E2FF4F3E7A0A1D25DDA85BA0DEA1",
+        "friendly_name": "Shadow Enemy Resolved",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bStartedFromShadowStrike",
         "guid": "DC97D950414EAF96D5AA2A8104872F8B",
         "friendly_name": "Started from Shadow Strike",
@@ -128,6 +145,40 @@
           "category": "object",
           "sub_category": null,
           "sub_category_object": "/Script/CoreUObject.Class'/Script/ContextualAnimation.ContextualAnimSceneAsset'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowAttackerAnimInstance",
+        "guid": "3E03EAB745CBF29F96C699B4C301C470",
+        "friendly_name": "Shadow Attacker Anim Instance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.AnimInstance'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowAttackerMontage",
+        "guid": "48198F704484BA3791708E93DFC7A13A",
+        "friendly_name": "Shadow Attacker Montage",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.AnimMontage'",
           "container": null,
           "is_reference": false,
           "is_const": false,
@@ -203,7 +254,10 @@
         "CanStartExecutionScene",
         "ClassifyShadowExecutionEnd",
         "HasShadowPairStartedPlayback",
-        "IsExecutionBindingPlaying"
+        "IsExecutionBindingPlaying",
+        "UnbindShadowAttackerMontage",
+        "OnShadowAttackerMontageEnded",
+        "BindShadowAttackerMontage"
       ],
       "macros": [],
       "delegates": [],
