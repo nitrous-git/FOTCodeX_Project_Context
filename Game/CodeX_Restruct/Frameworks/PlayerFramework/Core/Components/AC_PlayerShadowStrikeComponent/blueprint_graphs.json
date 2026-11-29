@@ -450,6 +450,23 @@
       }
     },
     {
+      "name": "MarkedTargets",
+      "guid": "03AEFF71418E43427C63719A5B47F118",
+      "friendly_name": "Marked Targets",
+      "category": "Marking",
+      "property_flags": 67589,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+        "container": "Array",
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "MaxChains",
       "guid": "6B70B8AF49B6457C9B64779266E2D838",
       "friendly_name": "Max Chains",
@@ -476,6 +493,40 @@
       "type": {
         "category": "real",
         "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "MaxMarkedTargets",
+      "guid": "6638ABDF4B2AD09E1DFD919A0E7525FC",
+      "friendly_name": "Max Marked Targets",
+      "category": "Marking",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "int",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "NextTargetIndex",
+      "guid": "8DE0F85D4D1C97EFDA31A5AD3A6DD825",
+      "friendly_name": "Next Target Index",
+      "category": "Chain",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "int",
+        "sub_category": null,
         "sub_category_object": null,
         "container": null,
         "is_reference": false,
@@ -1016,18 +1067,18 @@
       "name": "EventGraph",
       "kind": "event",
       "guid": "0938E068405C7529F4C0AD94B25DCA3C",
-      "node_count": 25,
-      "pin_count": 83,
-      "connection_count": 27,
-      "exec_connection_count": 11,
+      "node_count": 26,
+      "pin_count": 86,
+      "connection_count": 28,
+      "exec_connection_count": 12,
       "data_connection_count": 16
     },
     {
       "name": "HandleShadowStrikeInput",
       "kind": "function",
       "guid": "1D0A507D4102AD8354453AB633B89646",
-      "node_count": 26,
-      "pin_count": 112,
+      "node_count": 27,
+      "pin_count": 115,
       "connection_count": 24,
       "exec_connection_count": 15,
       "data_connection_count": 9
@@ -1046,20 +1097,20 @@
       "name": "EnterAimMode",
       "kind": "function",
       "guid": "8942414C4E510D39C5BCEFA541AB9F05",
-      "node_count": 31,
-      "pin_count": 116,
-      "connection_count": 33,
-      "exec_connection_count": 20,
+      "node_count": 34,
+      "pin_count": 127,
+      "connection_count": 35,
+      "exec_connection_count": 22,
       "data_connection_count": 13
     },
     {
       "name": "EndShadowStrike",
       "kind": "function",
       "guid": "F39DE54644670227D81B3495130C9DEF",
-      "node_count": 29,
-      "pin_count": 110,
-      "connection_count": 28,
-      "exec_connection_count": 23,
+      "node_count": 33,
+      "pin_count": 123,
+      "connection_count": 31,
+      "exec_connection_count": 26,
       "data_connection_count": 5
     },
     {
@@ -1106,11 +1157,11 @@
       "name": "FindBestShadowStrikeTarget",
       "kind": "function",
       "guid": "863FD90242629F7A07C382A24BDB1818",
-      "node_count": 64,
-      "pin_count": 201,
-      "connection_count": 67,
+      "node_count": 67,
+      "pin_count": 217,
+      "connection_count": 70,
       "exec_connection_count": 24,
-      "data_connection_count": 43
+      "data_connection_count": 46
     },
     {
       "name": "ClearTargetVisual",
@@ -1136,11 +1187,11 @@
       "name": "IsValidShadowStrikeCandidate",
       "kind": "function",
       "guid": "13E8A3854B5E9DF0C0640587373B8542",
-      "node_count": 65,
-      "pin_count": 179,
-      "connection_count": 68,
-      "exec_connection_count": 22,
-      "data_connection_count": 46
+      "node_count": 72,
+      "pin_count": 203,
+      "connection_count": 72,
+      "exec_connection_count": 24,
+      "data_connection_count": 48
     },
     {
       "name": "ScoreShadowStrikeCandidate",
@@ -1286,10 +1337,10 @@
       "name": "UpdateShadowAim",
       "kind": "function",
       "guid": "DB603A954B1815449F30CCA72A26B747",
-      "node_count": 11,
-      "pin_count": 38,
-      "connection_count": 10,
-      "exec_connection_count": 5,
+      "node_count": 12,
+      "pin_count": 41,
+      "connection_count": 11,
+      "exec_connection_count": 6,
       "data_connection_count": 5
     },
     {
@@ -1411,12 +1462,102 @@
       "connection_count": 18,
       "exec_connection_count": 7,
       "data_connection_count": 11
+    },
+    {
+      "name": "CancelShadowMarking",
+      "kind": "function",
+      "guid": "98F4B9464152960188C77998C4308333",
+      "node_count": 5,
+      "pin_count": 13,
+      "connection_count": 4,
+      "exec_connection_count": 2,
+      "data_connection_count": 2
+    },
+    {
+      "name": "ClearMarkedTargets",
+      "kind": "function",
+      "guid": "F7E77AC244D4CE4754F193A0977D9868",
+      "node_count": 3,
+      "pin_count": 7,
+      "connection_count": 2,
+      "exec_connection_count": 1,
+      "data_connection_count": 1
+    },
+    {
+      "name": "DrawDebugMarkedTargets",
+      "kind": "function",
+      "guid": "A9EBF1844156650BE31E1C8BA7580073",
+      "node_count": 11,
+      "pin_count": 42,
+      "connection_count": 12,
+      "exec_connection_count": 3,
+      "data_connection_count": 9
+    },
+    {
+      "name": "ValidateQueuedTarget",
+      "kind": "function",
+      "guid": "2A2088D74D7D29A6DD82D69F57A351CB",
+      "node_count": 32,
+      "pin_count": 94,
+      "connection_count": 31,
+      "exec_connection_count": 7,
+      "data_connection_count": 24
+    },
+    {
+      "name": "ToggleMarkedTarget",
+      "kind": "function",
+      "guid": "1ABD0CF34DB8BFA37289BA85504B0276",
+      "node_count": 36,
+      "pin_count": 111,
+      "connection_count": 35,
+      "exec_connection_count": 12,
+      "data_connection_count": 23
+    },
+    {
+      "name": "DisableShadowMarkingInput",
+      "kind": "function",
+      "guid": "3598E4134F1063189AAE758169F2D46F",
+      "node_count": 9,
+      "pin_count": 32,
+      "connection_count": 8,
+      "exec_connection_count": 3,
+      "data_connection_count": 5
+    },
+    {
+      "name": "ExecuteNextMarkedTarget",
+      "kind": "function",
+      "guid": "CBF7CC744C69C6A6A8DB1FA774E66598",
+      "node_count": 55,
+      "pin_count": 189,
+      "connection_count": 58,
+      "exec_connection_count": 29,
+      "data_connection_count": 29
+    },
+    {
+      "name": "ConfirmMarkedTargets",
+      "kind": "function",
+      "guid": "B8BC09AB43D651C6D14699A7F4D7EC7F",
+      "node_count": 21,
+      "pin_count": 85,
+      "connection_count": 23,
+      "exec_connection_count": 12,
+      "data_connection_count": 11
+    },
+    {
+      "name": "EnableShadowMarkingInput",
+      "kind": "function",
+      "guid": "49B0DD9A47382EFA5275399E3E69AFFA",
+      "node_count": 8,
+      "pin_count": 27,
+      "connection_count": 9,
+      "exec_connection_count": 3,
+      "data_connection_count": 6
     }
   ],
   "generated_graphs": [
     {
       "name": "ReceiveBeginPlay",
-      "guid": "411D8FC744B4422717C4A8B4C0768734",
+      "guid": "C755516242C66F9A40E487B6E9588795",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -1425,7 +1566,7 @@
     },
     {
       "name": "ReceiveTick",
-      "guid": "5F6ABF5242CF5095CF5C4FA40764737C",
+      "guid": "CF3626814A1259E8ED9DE89A2EE578A8",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1434,7 +1575,7 @@
     },
     {
       "name": "ReceiveEndPlay",
-      "guid": "EF14C1F7493A950775B7408D58428DE7",
+      "guid": "181C0D8747EECB6D019BB782258F9A2F",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1443,11 +1584,11 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 40,
+    "authored_graph_count": 49,
     "generated_graph_count": 3,
-    "authored_node_count": 1046,
-    "authored_pin_count": 3470,
-    "authored_connection_count": 1111,
+    "authored_node_count": 1246,
+    "authored_pin_count": 4143,
+    "authored_connection_count": 1307,
     "generated_node_count": 8,
     "generated_pin_count": 23
   },
@@ -1478,6 +1619,11 @@
       "file": "graphs/CancelOwnedShadowExecution.json"
     },
     {
+      "name": "CancelShadowMarking",
+      "kind": "function",
+      "file": "graphs/CancelShadowMarking.json"
+    },
+    {
       "name": "CanStartShadowStrike",
       "kind": "function",
       "file": "graphs/CanStartShadowStrike.json"
@@ -1486,6 +1632,11 @@
       "name": "CaptureShadowStrikeState",
       "kind": "function",
       "file": "graphs/CaptureShadowStrikeState.json"
+    },
+    {
+      "name": "ClearMarkedTargets",
+      "kind": "function",
+      "file": "graphs/ClearMarkedTargets.json"
     },
     {
       "name": "ClearPendingShadowExecutionRequest",
@@ -1498,14 +1649,34 @@
       "file": "graphs/ClearTargetVisual.json"
     },
     {
+      "name": "ConfirmMarkedTargets",
+      "kind": "function",
+      "file": "graphs/ConfirmMarkedTargets.json"
+    },
+    {
       "name": "ConfirmSelectedTarget",
       "kind": "function",
       "file": "graphs/ConfirmSelectedTarget.json"
     },
     {
+      "name": "DisableShadowMarkingInput",
+      "kind": "function",
+      "file": "graphs/DisableShadowMarkingInput.json"
+    },
+    {
+      "name": "DrawDebugMarkedTargets",
+      "kind": "function",
+      "file": "graphs/DrawDebugMarkedTargets.json"
+    },
+    {
       "name": "DrawDebugSelectedTarget",
       "kind": "function",
       "file": "graphs/DrawDebugSelectedTarget.json"
+    },
+    {
+      "name": "EnableShadowMarkingInput",
+      "kind": "function",
+      "file": "graphs/EnableShadowMarkingInput.json"
     },
     {
       "name": "EndShadowStrike",
@@ -1516,6 +1687,11 @@
       "name": "EnterAimMode",
       "kind": "function",
       "file": "graphs/EnterAimMode.json"
+    },
+    {
+      "name": "ExecuteNextMarkedTarget",
+      "kind": "function",
+      "file": "graphs/ExecuteNextMarkedTarget.json"
     },
     {
       "name": "FindBestShadowStrikeTarget",
@@ -1618,6 +1794,11 @@
       "file": "graphs/SwitchToShadowStrikeCameraMode.json"
     },
     {
+      "name": "ToggleMarkedTarget",
+      "kind": "function",
+      "file": "graphs/ToggleMarkedTarget.json"
+    },
+    {
       "name": "TryReserveShadowStrikeTarget",
       "kind": "function",
       "file": "graphs/TryReserveShadowStrikeTarget.json"
@@ -1646,6 +1827,11 @@
       "name": "UpdateShadowTravel",
       "kind": "function",
       "file": "graphs/UpdateShadowTravel.json"
+    },
+    {
+      "name": "ValidateQueuedTarget",
+      "kind": "function",
+      "file": "graphs/ValidateQueuedTarget.json"
     },
     {
       "name": "ValidateShadowTravelStep",

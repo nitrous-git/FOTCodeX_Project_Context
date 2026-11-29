@@ -26,7 +26,8 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
-      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState"
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Input/IMC_ShadowStrikeTargeting"
     ],
     "referencers": [
       "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
@@ -38,7 +39,7 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/InventoryPreview/BP_PlayerBase_InventoryPreview"
     ],
-    "non_architecture_dependency_count": 5,
+    "non_architecture_dependency_count": 6,
     "non_architecture_referencer_count": 0
   },
   "registry": {
@@ -496,6 +497,23 @@
         }
       },
       {
+        "name": "MarkedTargets",
+        "guid": "03AEFF71418E43427C63719A5B47F118",
+        "friendly_name": "Marked Targets",
+        "category": "Marking",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": "Array",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "MaxChains",
         "guid": "6B70B8AF49B6457C9B64779266E2D838",
         "friendly_name": "Max Chains",
@@ -522,6 +540,40 @@
         "type": {
           "category": "real",
           "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "MaxMarkedTargets",
+        "guid": "6638ABDF4B2AD09E1DFD919A0E7525FC",
+        "friendly_name": "Max Marked Targets",
+        "category": "Marking",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "NextTargetIndex",
+        "guid": "8DE0F85D4D1C97EFDA31A5AD3A6DD825",
+        "friendly_name": "Next Target Index",
+        "category": "Chain",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
           "sub_category_object": null,
           "container": null,
           "is_reference": false,
@@ -1100,7 +1152,16 @@
         "TrySetShadowTravelEntry",
         "HasAuthorizedShadowExecutionRequest",
         "ClearPendingShadowExecutionRequest",
-        "RestoreShadowPlayerFlags"
+        "RestoreShadowPlayerFlags",
+        "CancelShadowMarking",
+        "ClearMarkedTargets",
+        "DrawDebugMarkedTargets",
+        "ValidateQueuedTarget",
+        "ToggleMarkedTarget",
+        "DisableShadowMarkingInput",
+        "ExecuteNextMarkedTarget",
+        "ConfirmMarkedTargets",
+        "EnableShadowMarkingInput"
       ],
       "macros": [],
       "delegates": [],
