@@ -17,20 +17,24 @@
   },
   "architecture": {
     "dependencies": [
+      "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
-      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
-      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState",
-      "/Game/CodeX_Restruct/Shared/Core/Interfaces/BPI_CombatTargetable"
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState"
     ],
     "referencers": [
       "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_Execution",
-      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase"
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/InventoryPreview/BP_PlayerBase_InventoryPreview"
     ],
-    "non_architecture_dependency_count": 5,
+    "non_architecture_dependency_count": 6,
     "non_architecture_referencer_count": 0
   },
   "registry": {
@@ -97,6 +101,40 @@
         }
       },
       {
+        "name": "AimStartedRealTime",
+        "guid": "E0992B7E44DA2957ABBBD69B09963592",
+        "friendly_name": "Aim Started Real Time",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AimTimeoutRealTime",
+        "guid": "460218674B4BF7398A4474AC472ED3B9",
+        "friendly_name": "Aim Timeout Real Time",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bDebugShadowStrike",
         "guid": "789970E348E5A3B2AD93DB955CE3C623",
         "friendly_name": "Debug Shadow Strike",
@@ -124,6 +162,74 @@
           "category": "object",
           "sub_category": null,
           "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraSystem'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsAimDilation",
+        "guid": "3CF69AA744655F2CEA057A9347B0778A",
+        "friendly_name": "Owns Aim Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsTravelCamera",
+        "guid": "CD873ED04396D5FABAEA248B70E5031F",
+        "friendly_name": "Owns Travel Camera",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousCanBeInterrupted",
+        "guid": "028077F545DC45599C9B3EB36E7DCD75",
+        "friendly_name": "Previous Can be Interrupted",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousIgnoreDamageReact",
+        "guid": "D7C4A9BC4CD7602EF028059DE2FB1E47",
+        "friendly_name": "Previous Ignore Damage React",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
           "container": null,
           "is_reference": false,
           "is_const": false,
@@ -335,6 +441,40 @@
         }
       },
       {
+        "name": "OwnedRestrictionComponent",
+        "guid": "700346904BA8E5FD666044A97016FBFE",
+        "friendly_name": "Owned Restriction Component",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "OwnedRestrictionHandle",
+        "guid": "FE17878F447AFC520FB351899E0233B4",
+        "friendly_name": "Owned Restriction Handle",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "OwnerPlayer",
         "guid": "10B573084559259FAAC4E58FCBF039B6",
         "friendly_name": "Owner Player",
@@ -454,10 +594,61 @@
         }
       },
       {
+        "name": "PreviousGlobalDilation",
+        "guid": "50A41F084017670FFEF0DF984A4834F6",
+        "friendly_name": "Previous Global Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousPlayerDilation",
+        "guid": "0701805A43FCCF5609CE3CA40603126E",
+        "friendly_name": "Previous Player Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "PreviousSelectedTarget",
         "guid": "E7D1EB824B1E24D7D167EBA5FC36F0D5",
         "friendly_name": "Previous Selected Target",
         "category": "Runtime state",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ReservedShadowTarget",
+        "guid": "B5A09B274EFBE034B0881998903DFB2D",
+        "friendly_name": "Reserved Shadow Target",
+        "category": "Default",
         "property_flags": 67589,
         "default_value": null,
         "type": {
@@ -532,6 +723,23 @@
           "category": "real",
           "sub_category": "double",
           "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TargetAtDeparture",
+        "guid": "C2DCE6DC465960172226F7A06A65AF2A",
+        "friendly_name": "Target at Departure",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",
           "container": null,
           "is_reference": false,
           "is_const": false,
@@ -736,11 +944,20 @@
         "ForceEndShadowStrike",
         "RestoreCameraLag",
         "StartExecutionOnTarget",
-        "NotifyShadowExecutionFinished"
+        "NotifyShadowExecutionFinished",
+        "ReleaseShadowStrikeTarget",
+        "TryReserveShadowStrikeTarget",
+        "CaptureShadowStrikeState",
+        "UpdateShadowAim",
+        "ValidateShadowTravelStep",
+        "ReleaseShadowPlayerAction",
+        "UpdateShadowExecution",
+        "CancelOwnedShadowExecution"
       ],
       "macros": [],
       "delegates": [],
       "generated_graphs": [
+        "ReceiveEndPlay",
         "ReceiveTick",
         "ReceiveBeginPlay"
       ]

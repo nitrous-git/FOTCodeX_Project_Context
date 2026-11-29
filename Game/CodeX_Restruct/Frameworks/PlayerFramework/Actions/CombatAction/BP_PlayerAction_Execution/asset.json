@@ -29,6 +29,8 @@
       "/Game/CodeX_Restruct/Shared/Core/Interfaces/BPI_CombatTargetable"
     ],
     "referencers": [
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/DataAssets/DA_ActionMap_Instance"
     ],
     "non_architecture_dependency_count": 6,
@@ -46,6 +48,23 @@
     "interfaces": [],
     "components": [],
     "variables": [
+      {
+        "name": "bEndingShadowExecution",
+        "guid": "10ACBCA24FCDCD1AE176129E87D89924",
+        "friendly_name": "Ending Shadow Execution",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
       {
         "name": "bEnemyDeath",
         "guid": "4A987A3E464A85225F6A71A7A7BFDB9A",
@@ -79,6 +98,40 @@
           "is_const": false,
           "is_weak_pointer": false
         }
+      },
+      {
+        "name": "ShadowExecutionResult",
+        "guid": "14A850D4434EE6BFF8B60C8896D25949",
+        "friendly_name": "Shadow Execution Result",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "name",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowRequestTarget",
+        "guid": "05F08F25466B61CB896C0481A7F264F1",
+        "friendly_name": "Shadow Request Target",
+        "category": "Default",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
       }
     ],
     "graphs": {
@@ -90,7 +143,8 @@
         "EndAction",
         "SelectExecutionToPush",
         "SelectContextualAnimation",
-        "CheckForDeath"
+        "CheckForDeath",
+        "CancelOwnedShadowScene"
       ],
       "macros": [],
       "delegates": [],

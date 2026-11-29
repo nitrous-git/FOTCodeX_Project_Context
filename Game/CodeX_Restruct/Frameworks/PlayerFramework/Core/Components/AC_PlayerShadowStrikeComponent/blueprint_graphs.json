@@ -59,6 +59,40 @@
       }
     },
     {
+      "name": "AimStartedRealTime",
+      "guid": "E0992B7E44DA2957ABBBD69B09963592",
+      "friendly_name": "Aim Started Real Time",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "AimTimeoutRealTime",
+      "guid": "460218674B4BF7398A4474AC472ED3B9",
+      "friendly_name": "Aim Timeout Real Time",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bDebugShadowStrike",
       "guid": "789970E348E5A3B2AD93DB955CE3C623",
       "friendly_name": "Debug Shadow Strike",
@@ -86,6 +120,74 @@
         "category": "object",
         "sub_category": null,
         "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraSystem'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bOwnsAimDilation",
+      "guid": "3CF69AA744655F2CEA057A9347B0778A",
+      "friendly_name": "Owns Aim Dilation",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bOwnsTravelCamera",
+      "guid": "CD873ED04396D5FABAEA248B70E5031F",
+      "friendly_name": "Owns Travel Camera",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bPreviousCanBeInterrupted",
+      "guid": "028077F545DC45599C9B3EB36E7DCD75",
+      "friendly_name": "Previous Can be Interrupted",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bPreviousIgnoreDamageReact",
+      "guid": "D7C4A9BC4CD7602EF028059DE2FB1E47",
+      "friendly_name": "Previous Ignore Damage React",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
         "container": null,
         "is_reference": false,
         "is_const": false,
@@ -297,6 +399,40 @@
       }
     },
     {
+      "name": "OwnedRestrictionComponent",
+      "guid": "700346904BA8E5FD666044A97016FBFE",
+      "friendly_name": "Owned Restriction Component",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "OwnedRestrictionHandle",
+      "guid": "FE17878F447AFC520FB351899E0233B4",
+      "friendly_name": "Owned Restriction Handle",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "struct",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "OwnerPlayer",
       "guid": "10B573084559259FAAC4E58FCBF039B6",
       "friendly_name": "Owner Player",
@@ -416,10 +552,61 @@
       }
     },
     {
+      "name": "PreviousGlobalDilation",
+      "guid": "50A41F084017670FFEF0DF984A4834F6",
+      "friendly_name": "Previous Global Dilation",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "PreviousPlayerDilation",
+      "guid": "0701805A43FCCF5609CE3CA40603126E",
+      "friendly_name": "Previous Player Dilation",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "PreviousSelectedTarget",
       "guid": "E7D1EB824B1E24D7D167EBA5FC36F0D5",
       "friendly_name": "Previous Selected Target",
       "category": "Runtime state",
+      "property_flags": 67589,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "ReservedShadowTarget",
+      "guid": "B5A09B274EFBE034B0881998903DFB2D",
+      "friendly_name": "Reserved Shadow Target",
+      "category": "Default",
       "property_flags": 67589,
       "default_value": null,
       "type": {
@@ -494,6 +681,23 @@
         "category": "real",
         "sub_category": "double",
         "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "TargetAtDeparture",
+      "guid": "C2DCE6DC465960172226F7A06A65AF2A",
+      "friendly_name": "Target at Departure",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "struct",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",
         "container": null,
         "is_reference": false,
         "is_const": false,
@@ -676,8 +880,8 @@
       "name": "EventGraph",
       "kind": "event",
       "guid": "0938E068405C7529F4C0AD94B25DCA3C",
-      "node_count": 23,
-      "pin_count": 77,
+      "node_count": 25,
+      "pin_count": 83,
       "connection_count": 27,
       "exec_connection_count": 11,
       "data_connection_count": 16
@@ -686,41 +890,41 @@
       "name": "HandleShadowStrikeInput",
       "kind": "function",
       "guid": "1D0A507D4102AD8354453AB633B89646",
-      "node_count": 19,
-      "pin_count": 70,
-      "connection_count": 17,
-      "exec_connection_count": 11,
-      "data_connection_count": 6
+      "node_count": 20,
+      "pin_count": 73,
+      "connection_count": 19,
+      "exec_connection_count": 12,
+      "data_connection_count": 7
     },
     {
       "name": "CanStartShadowStrike",
       "kind": "function",
       "guid": "C0C26D004B4CC6F1489EF18AFFA9F1B8",
-      "node_count": 18,
-      "pin_count": 39,
-      "connection_count": 13,
-      "exec_connection_count": 7,
-      "data_connection_count": 6
+      "node_count": 28,
+      "pin_count": 71,
+      "connection_count": 31,
+      "exec_connection_count": 16,
+      "data_connection_count": 15
     },
     {
       "name": "EnterAimMode",
       "kind": "function",
       "guid": "8942414C4E510D39C5BCEFA541AB9F05",
-      "node_count": 27,
-      "pin_count": 97,
-      "connection_count": 29,
-      "exec_connection_count": 18,
+      "node_count": 28,
+      "pin_count": 100,
+      "connection_count": 30,
+      "exec_connection_count": 19,
       "data_connection_count": 11
     },
     {
       "name": "EndShadowStrike",
       "kind": "function",
       "guid": "F39DE54644670227D81B3495130C9DEF",
-      "node_count": 27,
-      "pin_count": 101,
-      "connection_count": 27,
-      "exec_connection_count": 17,
-      "data_connection_count": 10
+      "node_count": 34,
+      "pin_count": 118,
+      "connection_count": 33,
+      "exec_connection_count": 21,
+      "data_connection_count": 12
     },
     {
       "name": "ApplyPlayerShadowVisuals",
@@ -766,10 +970,10 @@
       "name": "FindBestShadowStrikeTarget",
       "kind": "function",
       "guid": "863FD90242629F7A07C382A24BDB1818",
-      "node_count": 63,
-      "pin_count": 197,
-      "connection_count": 66,
-      "exec_connection_count": 23,
+      "node_count": 64,
+      "pin_count": 201,
+      "connection_count": 67,
+      "exec_connection_count": 24,
       "data_connection_count": 43
     },
     {
@@ -796,11 +1000,11 @@
       "name": "IsValidShadowStrikeCandidate",
       "kind": "function",
       "guid": "13E8A3854B5E9DF0C0640587373B8542",
-      "node_count": 62,
-      "pin_count": 173,
-      "connection_count": 63,
-      "exec_connection_count": 21,
-      "data_connection_count": 42
+      "node_count": 65,
+      "pin_count": 179,
+      "connection_count": 68,
+      "exec_connection_count": 22,
+      "data_connection_count": 46
     },
     {
       "name": "ScoreShadowStrikeCandidate",
@@ -816,107 +1020,196 @@
       "name": "HasShadowStrikeLineOfSight",
       "kind": "function",
       "guid": "77F0C2B440AE99C76D5451A309236CD2",
-      "node_count": 26,
-      "pin_count": 90,
-      "connection_count": 26,
+      "node_count": 27,
+      "pin_count": 94,
+      "connection_count": 28,
       "exec_connection_count": 8,
-      "data_connection_count": 18
+      "data_connection_count": 20
     },
     {
       "name": "ConfirmSelectedTarget",
       "kind": "function",
       "guid": "09B2535D4A75E877DFB3DDA94B7D058D",
-      "node_count": 32,
-      "pin_count": 111,
-      "connection_count": 31,
-      "exec_connection_count": 15,
-      "data_connection_count": 16
+      "node_count": 20,
+      "pin_count": 68,
+      "connection_count": 27,
+      "exec_connection_count": 13,
+      "data_connection_count": 14
     },
     {
       "name": "RestoreTimeDilationBeforeTravel",
       "kind": "function",
       "guid": "C8233398400E35FAB2A5B59B8616AE75",
-      "node_count": 6,
-      "pin_count": 19,
-      "connection_count": 5,
-      "exec_connection_count": 3,
-      "data_connection_count": 2
+      "node_count": 18,
+      "pin_count": 59,
+      "connection_count": 20,
+      "exec_connection_count": 8,
+      "data_connection_count": 12
     },
     {
       "name": "StartShadowTravel",
       "kind": "function",
       "guid": "03D3EC624939CD5AE2111FBC228CAF80",
-      "node_count": 85,
-      "pin_count": 251,
-      "connection_count": 91,
-      "exec_connection_count": 27,
-      "data_connection_count": 64
+      "node_count": 86,
+      "pin_count": 260,
+      "connection_count": 94,
+      "exec_connection_count": 31,
+      "data_connection_count": 63
     },
     {
       "name": "UpdateShadowTravel",
       "kind": "function",
       "guid": "A7A1754E4C45020D5736BC9BC902E4D6",
-      "node_count": 44,
-      "pin_count": 134,
-      "connection_count": 45,
-      "exec_connection_count": 17,
-      "data_connection_count": 28
+      "node_count": 47,
+      "pin_count": 145,
+      "connection_count": 49,
+      "exec_connection_count": 20,
+      "data_connection_count": 29
     },
     {
       "name": "FinishShadowTravel",
       "kind": "function",
       "guid": "EE17C24B4A45F110E23ED883BE296BA4",
-      "node_count": 22,
-      "pin_count": 79,
-      "connection_count": 21,
-      "exec_connection_count": 11,
-      "data_connection_count": 10
+      "node_count": 19,
+      "pin_count": 64,
+      "connection_count": 19,
+      "exec_connection_count": 12,
+      "data_connection_count": 7
     },
     {
       "name": "ForceEndShadowStrike",
       "kind": "function",
       "guid": "D7AA93BE4760F505201EF5A328112406",
-      "node_count": 31,
-      "pin_count": 96,
-      "connection_count": 36,
-      "exec_connection_count": 9,
-      "data_connection_count": 27
+      "node_count": 2,
+      "pin_count": 4,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
     },
     {
       "name": "RestoreCameraLag",
       "kind": "function",
       "guid": "63131B054459E9AE7998FC83B73087A0",
-      "node_count": 13,
-      "pin_count": 35,
-      "connection_count": 14,
-      "exec_connection_count": 5,
-      "data_connection_count": 9
+      "node_count": 16,
+      "pin_count": 46,
+      "connection_count": 17,
+      "exec_connection_count": 7,
+      "data_connection_count": 10
     },
     {
       "name": "StartExecutionOnTarget",
       "kind": "function",
       "guid": "2044EC844E79B08375DACCA14C1A8B50",
-      "node_count": 46,
-      "pin_count": 141,
-      "connection_count": 49,
-      "exec_connection_count": 20,
-      "data_connection_count": 29
+      "node_count": 21,
+      "pin_count": 72,
+      "connection_count": 21,
+      "exec_connection_count": 13,
+      "data_connection_count": 8
     },
     {
       "name": "NotifyShadowExecutionFinished",
       "kind": "function",
       "guid": "35A17107493F404581DE7FA353E4418B",
       "node_count": 18,
-      "pin_count": 54,
-      "connection_count": 17,
-      "exec_connection_count": 10,
-      "data_connection_count": 7
+      "pin_count": 65,
+      "connection_count": 22,
+      "exec_connection_count": 8,
+      "data_connection_count": 14
+    },
+    {
+      "name": "ReleaseShadowStrikeTarget",
+      "kind": "function",
+      "guid": "A19A69794C9FDD80AC0EA18B51659597",
+      "node_count": 11,
+      "pin_count": 40,
+      "connection_count": 14,
+      "exec_connection_count": 9,
+      "data_connection_count": 5
+    },
+    {
+      "name": "TryReserveShadowStrikeTarget",
+      "kind": "function",
+      "guid": "7B43D26844B2EF20F43D78BEE6997871",
+      "node_count": 11,
+      "pin_count": 37,
+      "connection_count": 15,
+      "exec_connection_count": 6,
+      "data_connection_count": 9
+    },
+    {
+      "name": "CaptureShadowStrikeState",
+      "kind": "function",
+      "guid": "6A48E1634E8AEC1A1AD29D9F03FADF86",
+      "node_count": 13,
+      "pin_count": 45,
+      "connection_count": 14,
+      "exec_connection_count": 6,
+      "data_connection_count": 8
+    },
+    {
+      "name": "UpdateShadowAim",
+      "kind": "function",
+      "guid": "DB603A954B1815449F30CCA72A26B747",
+      "node_count": 10,
+      "pin_count": 28,
+      "connection_count": 9,
+      "exec_connection_count": 4,
+      "data_connection_count": 5
+    },
+    {
+      "name": "ValidateShadowTravelStep",
+      "kind": "function",
+      "guid": "812F54AD49BEE3B638AC61B352380AD9",
+      "node_count": 38,
+      "pin_count": 135,
+      "connection_count": 54,
+      "exec_connection_count": 8,
+      "data_connection_count": 46
+    },
+    {
+      "name": "ReleaseShadowPlayerAction",
+      "kind": "function",
+      "guid": "24BC575D49E675B2420B03B5555828ED",
+      "node_count": 7,
+      "pin_count": 20,
+      "connection_count": 8,
+      "exec_connection_count": 3,
+      "data_connection_count": 5
+    },
+    {
+      "name": "UpdateShadowExecution",
+      "kind": "function",
+      "guid": "A1604EC14F0C3C8E14F1D098915D6350",
+      "node_count": 8,
+      "pin_count": 20,
+      "connection_count": 7,
+      "exec_connection_count": 3,
+      "data_connection_count": 4
+    },
+    {
+      "name": "CancelOwnedShadowExecution",
+      "kind": "function",
+      "guid": "580359074A9C41564E7F4DA17F3968D6",
+      "node_count": 11,
+      "pin_count": 32,
+      "connection_count": 13,
+      "exec_connection_count": 3,
+      "data_connection_count": 10
     }
   ],
   "generated_graphs": [
     {
+      "name": "ReceiveEndPlay",
+      "guid": "52C5CDAB4AB1FFCAB5AA04BC87C7B9CD",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
       "name": "ReceiveTick",
-      "guid": "994AC4C444790AE8AFD75EA9E9B9F022",
+      "guid": "551DB0A546EE74C2E3E7E9AF4F6EF51E",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -925,7 +1218,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "79E59FC54BB798CADB61658726B8DC8D",
+      "guid": "786630494FA98F5E927017A0C438B9F9",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -934,13 +1227,13 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 24,
-    "generated_graph_count": 2,
-    "authored_node_count": 645,
-    "authored_pin_count": 2017,
-    "authored_connection_count": 655,
-    "generated_node_count": 5,
-    "generated_pin_count": 14
+    "authored_graph_count": 32,
+    "generated_graph_count": 3,
+    "authored_node_count": 730,
+    "authored_pin_count": 2312,
+    "authored_connection_count": 785,
+    "generated_node_count": 8,
+    "generated_pin_count": 23
   },
   "graph_files": [
     {
@@ -959,9 +1252,19 @@
       "file": "graphs/ApplyTargetVisual.json"
     },
     {
+      "name": "CancelOwnedShadowExecution",
+      "kind": "function",
+      "file": "graphs/CancelOwnedShadowExecution.json"
+    },
+    {
       "name": "CanStartShadowStrike",
       "kind": "function",
       "file": "graphs/CanStartShadowStrike.json"
+    },
+    {
+      "name": "CaptureShadowStrikeState",
+      "kind": "function",
+      "file": "graphs/CaptureShadowStrikeState.json"
     },
     {
       "name": "ClearTargetVisual",
@@ -1024,6 +1327,16 @@
       "file": "graphs/NotifyShadowExecutionFinished.json"
     },
     {
+      "name": "ReleaseShadowPlayerAction",
+      "kind": "function",
+      "file": "graphs/ReleaseShadowPlayerAction.json"
+    },
+    {
+      "name": "ReleaseShadowStrikeTarget",
+      "kind": "function",
+      "file": "graphs/ReleaseShadowStrikeTarget.json"
+    },
+    {
       "name": "RestoreCameraLag",
       "kind": "function",
       "file": "graphs/RestoreCameraLag.json"
@@ -1054,14 +1367,34 @@
       "file": "graphs/SwitchToShadowStrikeCameraMode.json"
     },
     {
+      "name": "TryReserveShadowStrikeTarget",
+      "kind": "function",
+      "file": "graphs/TryReserveShadowStrikeTarget.json"
+    },
+    {
       "name": "UpdateSelectedShadowStrikeTarget",
       "kind": "function",
       "file": "graphs/UpdateSelectedShadowStrikeTarget.json"
     },
     {
+      "name": "UpdateShadowAim",
+      "kind": "function",
+      "file": "graphs/UpdateShadowAim.json"
+    },
+    {
+      "name": "UpdateShadowExecution",
+      "kind": "function",
+      "file": "graphs/UpdateShadowExecution.json"
+    },
+    {
       "name": "UpdateShadowTravel",
       "kind": "function",
       "file": "graphs/UpdateShadowTravel.json"
+    },
+    {
+      "name": "ValidateShadowTravelStep",
+      "kind": "function",
+      "file": "graphs/ValidateShadowTravelStep.json"
     }
   ]
 }
