@@ -535,6 +535,23 @@
       }
     },
     {
+      "name": "bShadowSequenceDamageImmune",
+      "guid": "D3C6457341F6DF1E5F992DBA5328B985",
+      "friendly_name": "Shadow Sequence Damage Immune",
+      "category": "Damage Immunity",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bTraversalWeaponHidden",
       "guid": "28D97A2546E35F32EC7F189E75238F71",
       "friendly_name": "Traversal Weapon Hidden",
@@ -1898,8 +1915,8 @@
       "name": "ApplyHitResources",
       "kind": "function",
       "guid": "74BD5CEC466A0DB09041EBB4B7CBBB49",
-      "node_count": 29,
-      "pin_count": 94,
+      "node_count": 30,
+      "pin_count": 96,
       "connection_count": 35,
       "exec_connection_count": 14,
       "data_connection_count": 21
@@ -1908,8 +1925,8 @@
       "name": "ApplyDirectDamage",
       "kind": "function",
       "guid": "8F557C37484512EFA97EE398733A633F",
-      "node_count": 21,
-      "pin_count": 64,
+      "node_count": 23,
+      "pin_count": 69,
       "connection_count": 23,
       "exec_connection_count": 2,
       "data_connection_count": 21
@@ -1948,8 +1965,8 @@
       "name": "HandleAnyResourceDamage",
       "kind": "function",
       "guid": "D22DBAD345CC4A9C8C56D6A5558953FA",
-      "node_count": 20,
-      "pin_count": 72,
+      "node_count": 21,
+      "pin_count": 74,
       "connection_count": 27,
       "exec_connection_count": 12,
       "data_connection_count": 15
@@ -2323,6 +2340,16 @@
       "connection_count": 0,
       "exec_connection_count": 0,
       "data_connection_count": 0
+    },
+    {
+      "name": "HasEffectiveDamageImmunity",
+      "kind": "function",
+      "guid": "EE2B8E604D73478564964CA4C360A8C8",
+      "node_count": 5,
+      "pin_count": 11,
+      "connection_count": 4,
+      "exec_connection_count": 1,
+      "data_connection_count": 3
     }
   ],
   "generated_graphs": [
@@ -2355,7 +2382,7 @@
     },
     {
       "name": "InpActEvt_Gamepad_RightShoulder_K2Node_InputKeyEvent_4",
-      "guid": "72DF4F1245AE5F81439E74AB179BB51A",
+      "guid": "7DC2126C4FDF05E9F0041A93964D3780",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2364,7 +2391,7 @@
     },
     {
       "name": "InpActEvt_Zero_K2Node_InputDebugKeyEvent_0",
-      "guid": "EC7564C5406E63332FCA4AAA1A073C96",
+      "guid": "8705682943388323E1484C988A5CCA5F",
       "node_count": 3,
       "pin_count": 11,
       "connection_count": 4,
@@ -2373,7 +2400,7 @@
     },
     {
       "name": "InpActEvt_F_K2Node_InputKeyEvent_3",
-      "guid": "93C38DA843579716ECDC9193497D2391",
+      "guid": "A9D011D843EC9423EB967EB15B9179DE",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2382,7 +2409,7 @@
     },
     {
       "name": "InpActEvt_MiddleMouseButton_K2Node_InputKeyEvent_2",
-      "guid": "1B31C4CF44B030A8DF106F93FBE40CAC",
+      "guid": "CB8C3A5444D663CD939F318F279BE704",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2391,7 +2418,7 @@
     },
     {
       "name": "OnNotifyEnd_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "DC24323B42CAAAE18394BCA40741A629",
+      "guid": "5A8675EC419B07561BBDFD8F9FCF584D",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2400,7 +2427,7 @@
     },
     {
       "name": "OnNotifyBegin_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "0F545D834D9DE7C670D40C91BC9E6CB3",
+      "guid": "D070F482481E0B7C46CD6DB61DBBA958",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2409,7 +2436,7 @@
     },
     {
       "name": "OnInterrupted_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "15D907C14594E305BBF67CB97701832B",
+      "guid": "6C820796486D9C6DE05BBF8E250DB1E1",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2418,7 +2445,7 @@
     },
     {
       "name": "OnBlendOut_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "5A17B6244DDB3422E77E5D98D380A145",
+      "guid": "BD8CEE3344BE6B10B00F7E979ADE72FD",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2427,7 +2454,7 @@
     },
     {
       "name": "OnCompleted_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "B523B10C4DDB7709D86918A7440A7BED",
+      "guid": "FCAF1433476078B982A5018544AC363A",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2436,7 +2463,7 @@
     },
     {
       "name": "OnNotifyEnd_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "BF7EA7D94A205C8A87DAE1908104054A",
+      "guid": "91A2C01A4F11E7A8C39E19ABB04BC8A5",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2445,7 +2472,7 @@
     },
     {
       "name": "OnNotifyBegin_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "51DFDB054E4FF14A2339728FD7C6B095",
+      "guid": "79657F734BFB32CC750029B41DC5CCBF",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2454,7 +2481,7 @@
     },
     {
       "name": "OnInterrupted_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "2A05FBA742F04134546D56A9A0F0FB8F",
+      "guid": "58A5874C4B6C7357BA5CCA8DDF7FAE42",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2463,7 +2490,7 @@
     },
     {
       "name": "OnBlendOut_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "D7A3E21B461AC60698FBF28211398C42",
+      "guid": "40F5D62D4020B6155D9DBFABE1693BF9",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2472,7 +2499,7 @@
     },
     {
       "name": "OnCompleted_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "06191E624EA1334C68703DB4F095C8F1",
+      "guid": "EA0F60F9458070C46F2097BCD4EFA339",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2481,7 +2508,7 @@
     },
     {
       "name": "InpActEvt_V_K2Node_InputKeyEvent_1",
-      "guid": "6868C3A340B577DA16702286DDE0B3FD",
+      "guid": "17D239224D140C06294CBD9810624F89",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2490,7 +2517,7 @@
     },
     {
       "name": "InpActEvt_F8_K2Node_InputKeyEvent_0",
-      "guid": "083361D442AD7BA7B247D8B16EF81DE6",
+      "guid": "14875FB04FA9B2F5416F88BC2F36C06B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2499,7 +2526,7 @@
     },
     {
       "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_1_ComponentOnTargetLockedOnOff__DelegateSignature",
-      "guid": "E61FA7594B31D7701417A098515CB633",
+      "guid": "5A2E0DCB4F2E038BACFCC1AA9D5617B9",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2508,7 +2535,7 @@
     },
     {
       "name": "CS_PlayAnim",
-      "guid": "20C05CA445B4B310A213EA8BB85ECAC8",
+      "guid": "158C68A84FA52A4B4F819DB528AA5AB6",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2517,7 +2544,7 @@
     },
     {
       "name": "CS_ResetBlock",
-      "guid": "FBF60CCC471BFAF2F942F8864EC0142C",
+      "guid": "0E973DA54229C33ED42489BA653C0751",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2526,7 +2553,7 @@
     },
     {
       "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_0_ComponentOnTargetLockedOnOff__DelegateSignature",
-      "guid": "F50ACD38422138524D4EB496E22CAC4C",
+      "guid": "A8EB44644382169DE3AE9AA200AB50EC",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2535,7 +2562,7 @@
     },
     {
       "name": "ReceiveAnyDamage",
-      "guid": "951436AD4576084728727A8E7A8BE5B4",
+      "guid": "6CB5AB7A4A3D97440FE7318622B10564",
       "node_count": 3,
       "pin_count": 15,
       "connection_count": 6,
@@ -2544,7 +2571,7 @@
     },
     {
       "name": "CS_SetAllReferences",
-      "guid": "8412C8724E25F44989EC948B2BFB612A",
+      "guid": "BB0B09BB44F88269C4FAC09277FD08E7",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2553,7 +2580,7 @@
     },
     {
       "name": "CS_LauchCharacterUtil",
-      "guid": "DAF761554DB914A5522298A47BB46F5D",
+      "guid": "2096DE5F48E32A5548C17BB395D0C178",
       "node_count": 3,
       "pin_count": 13,
       "connection_count": 5,
@@ -2562,7 +2589,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "BF57DEA440D2A6C591A673BD626501EC",
+      "guid": "1C3B5FD5400C9585EE72839FF7C040B2",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2571,7 +2598,7 @@
     },
     {
       "name": "SetAttackClampActive",
-      "guid": "1D210CFD41ED65BEE31DD9ADB5635F08",
+      "guid": "8FA0E56B4DF679B8630F93822B8AC926",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2580,7 +2607,7 @@
     },
     {
       "name": "CS_TickAttackClamp",
-      "guid": "B2A52B3E427985C03D96AA96FF78CB6C",
+      "guid": "FA339F8C45168110C5C7C5B03F3C0721",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2589,7 +2616,7 @@
     },
     {
       "name": "ReceiveTick",
-      "guid": "3393FDA9404EB715BCACB7A1D38E720D",
+      "guid": "0130BFCC4EBF4AF6B9625791745219C0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2598,7 +2625,7 @@
     },
     {
       "name": "CS_SlowGlobalTimeDilation",
-      "guid": "2DC4BE0B404170C255E9AB9DA35D1093",
+      "guid": "1F6FE9CD4D5782719663628D56DC53E1",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2607,7 +2634,7 @@
     },
     {
       "name": "CS_ResetGlobalTimeDilation",
-      "guid": "9E3592874D1DDA28C38815903003110C",
+      "guid": "D08684264B1CCBE31FB281A296B0D7D1",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2616,7 +2643,7 @@
     },
     {
       "name": "ApplyResolvedHit",
-      "guid": "96E96B6E40C9EC27F033769371280557",
+      "guid": "178AE3F840CF580569C8ECB58EFED793",
       "node_count": 3,
       "pin_count": 17,
       "connection_count": 7,
@@ -2625,7 +2652,7 @@
     },
     {
       "name": "CS_FaceTarget",
-      "guid": "D09D8738450EA0D7FE0258B306EC5447",
+      "guid": "A5D069114639532BC49EF6997C7A91AB",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2634,7 +2661,7 @@
     },
     {
       "name": "CS_SetOrientationAndFace",
-      "guid": "4B867FD64EBD21E68FE3FC99D0A7ED0F",
+      "guid": "5C9120FF429B6FBBF1D6629435042A36",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2643,7 +2670,7 @@
     },
     {
       "name": "CS_CreateDebugWidget",
-      "guid": "4D660FCA4A285E4FF411BE8BAAAC750B",
+      "guid": "D63D54974FD50EDFB19A0A998ACF096F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2652,7 +2679,7 @@
     },
     {
       "name": "CS_ReceiveBossDebugText",
-      "guid": "1EBF65C44069DBFC9FAA38BE3DC775A2",
+      "guid": "ED8C2A3F4D2498C4005F8E8EC7DBCDBB",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2661,7 +2688,7 @@
     },
     {
       "name": "CS_SetExecuted",
-      "guid": "8468A3424D7B353744A322A575BF106B",
+      "guid": "D69070B2414A97213B5874B02968C5FE",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2670,7 +2697,7 @@
     },
     {
       "name": "CS_PlayExecutedCamera",
-      "guid": "71F1B3F54EA8F6BA39D2F2A3BB868D4E",
+      "guid": "AC0AD2964C8A2CA3875883A3438CA4B8",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2679,7 +2706,7 @@
     },
     {
       "name": "CS_ToggleLocomotion",
-      "guid": "9715BCF44D6BF58CB3BB8691EF96AB2E",
+      "guid": "52876BA74C6CD050F5DAE7BD2DD55577",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2688,7 +2715,7 @@
     },
     {
       "name": "CS_DoDamage",
-      "guid": "E8EB8AAA42D42EF858CAC28D0A523448",
+      "guid": "0D86D1D642624B30A09D3B963507FCB0",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2697,7 +2724,7 @@
     },
     {
       "name": "CS_PlayExecutionCamera",
-      "guid": "5E0F5B554631562C1F0D8AAF67FD6EC7",
+      "guid": "86DD88A74ED590D4A291A18B78DB0627",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2706,7 +2733,7 @@
     },
     {
       "name": "CS_HitTImer",
-      "guid": "0CB2634D4B81E1807F7E4080482C9C34",
+      "guid": "FC037EDB4FCF817CF9DB9585CCF9C09D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2715,7 +2742,7 @@
     },
     {
       "name": "CS_ResetHitCounter",
-      "guid": "17D855114BAED982DD6B9EA58B9E79B9",
+      "guid": "252E3CFC464D85A790A8B4B704203772",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2724,7 +2751,7 @@
     },
     {
       "name": "CS_PlayCameraShake",
-      "guid": "FA1800194C1EA7F258F3A5A8C1CB9B9C",
+      "guid": "F5CF117B41C4ADFECE2A63BEEC3A3598",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2733,7 +2760,7 @@
     },
     {
       "name": "OnLanded",
-      "guid": "4341F9C74D2BAE2400A3879906EE6BA2",
+      "guid": "500836F244197D93FF699CB158DBE5A0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2742,7 +2769,7 @@
     },
     {
       "name": "BndEvt__ThirdPersonCharacter_BP_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
-      "guid": "D032FE6C42DA9331BED9BCB150A38451",
+      "guid": "F282BFB745740ABAD053D89DF6DBB93A",
       "node_count": 3,
       "pin_count": 19,
       "connection_count": 8,
@@ -2751,7 +2778,7 @@
     },
     {
       "name": "BndEvt__BP_ThirdPersonCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_29_ComponentHitSignature__DelegateSignature",
-      "guid": "8A65ED8A45243A011F4ACD9C97EA7DB1",
+      "guid": "8E5A673549AE230E41D05A9D11DD9B82",
       "node_count": 3,
       "pin_count": 17,
       "connection_count": 7,
@@ -2760,7 +2787,7 @@
     },
     {
       "name": "CE_ForceBackToCommon",
-      "guid": "ED270FBF4CAEBF2ABEBDFFBB71A6C1C3",
+      "guid": "5CC50374412407BEC6310DAA23A34CE2",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2769,7 +2796,7 @@
     },
     {
       "name": "CE_EquipKatana",
-      "guid": "3727B9E04EDC2EEE337310AF26DF54E9",
+      "guid": "471546404FEE4EC4B87C2FBAB58CF151",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2778,7 +2805,7 @@
     },
     {
       "name": "CE_EquipSNS",
-      "guid": "3D4BFE3A4074148F45BC698C19D7AD2C",
+      "guid": "FAF63FF24F3CB4524C3F458BD0F8625B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2787,7 +2814,7 @@
     },
     {
       "name": "CE_EquipCommon",
-      "guid": "D12B13F147C82B55B4D1F8B6E191E678",
+      "guid": "43A4CF0245CA174774C19395DD528023",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2796,7 +2823,7 @@
     },
     {
       "name": "CE_EquipTwinblades",
-      "guid": "D745C58A4B5BA841F1DAD891E844244C",
+      "guid": "52BE258A4EFBC05F4FCEE397AD98976F",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2805,7 +2832,7 @@
     },
     {
       "name": "BndEvt__BP_PlayerBase_AC_EquipmentComponent_K2Node_ComponentBoundEvent_2_OnEquipmentSlotChanged__DelegateSignature",
-      "guid": "4CF57D814232DEF24CE5769164FE58ED",
+      "guid": "BE445F444B3200C3922FA4B3A10679FC",
       "node_count": 3,
       "pin_count": 13,
       "connection_count": 5,
@@ -2814,7 +2841,7 @@
     },
     {
       "name": "CE_DebugEquipStarterInventory",
-      "guid": "382D72174E16082ECA2998A94208C1E3",
+      "guid": "EDB8F15043770CE4C46F8CB7A709EF80",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2823,7 +2850,7 @@
     },
     {
       "name": "BndEvt__BP_PlayerBase_AC_CharacterStatsComponent_K2Node_ComponentBoundEvent_3_OnStatsChanged__DelegateSignature",
-      "guid": "2D09C2964AE3004B5B7466927FC8CCBC",
+      "guid": "E7F5035D43E10068BF0F68BA2248A715",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2832,7 +2859,7 @@
     },
     {
       "name": "BndEvt__BP_PlayerBase_AC_ProgressionComponent_K2Node_ComponentBoundEvent_5_OnProgressionChanged__DelegateSignature",
-      "guid": "41D5676746AC4EF5B5F2D38C538F8073",
+      "guid": "7A332916463FC693272DAAAB4A3A706F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2841,7 +2868,7 @@
     },
     {
       "name": "CE_TransitionPose",
-      "guid": "50A7DDC341D8CFC1B4A9FCB8EA92B0C2",
+      "guid": "5E5E67594158CFAC2BC2A18221F80A1B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2850,7 +2877,7 @@
     },
     {
       "name": "CE_Equip",
-      "guid": "827C24324B027016913ADFA23C529AB8",
+      "guid": "BEB9A69543501ACF56DD728138797894",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2859,7 +2886,7 @@
     },
     {
       "name": "CE_Unequip",
-      "guid": "9C6CF2174369C43829BBE692F8F87C24",
+      "guid": "0B7C8BA3413F6F699B2E58886FDD031C",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2868,7 +2895,7 @@
     },
     {
       "name": "CE_StartBlocking",
-      "guid": "D403598B444C2F7A83174E844E11C8CC",
+      "guid": "8A5C08694ADBD1DD5BCE328B5FA7123F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2877,7 +2904,7 @@
     },
     {
       "name": "BndEvt__BP_PlayerBase_AC_EquipmentComponent_K2Node_ComponentBoundEvent_6_OnActiveWeaponChanged__DelegateSignature",
-      "guid": "CAF12DB7469C4154D111D8A4AD17FDB9",
+      "guid": "D12771B148BD909A7C03A4964D85417F",
       "node_count": 3,
       "pin_count": 15,
       "connection_count": 6,
@@ -2886,7 +2913,7 @@
     },
     {
       "name": "CFA_ApplyDetectedMeleeHit",
-      "guid": "0B9CE3684863F6FC4A242AB4C9F7DC25",
+      "guid": "F5989818437932508E5AB19CF58BF5B0",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2895,11 +2922,11 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 70,
+    "authored_graph_count": 71,
     "generated_graph_count": 63,
-    "authored_node_count": 1663,
-    "authored_pin_count": 5726,
-    "authored_connection_count": 1910,
+    "authored_node_count": 1672,
+    "authored_pin_count": 5746,
+    "authored_connection_count": 1914,
     "generated_node_count": 182,
     "generated_pin_count": 558
   },
@@ -3088,6 +3115,11 @@
       "name": "HandleStaminaExhausted",
       "kind": "function",
       "file": "graphs/HandleStaminaExhausted.json"
+    },
+    {
+      "name": "HasEffectiveDamageImmunity",
+      "kind": "function",
+      "file": "graphs/HasEffectiveDamageImmunity.json"
     },
     {
       "name": "In Short Range",
