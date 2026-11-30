@@ -280,6 +280,23 @@
       }
     },
     {
+      "name": "bSuspendGroupDuringSequence",
+      "guid": "5879B6334809D3F60D45DFB758643A7E",
+      "friendly_name": "Suspend Group During Sequence",
+      "category": "Group Suspension",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bTravelWasNavWalking",
       "guid": "47D9C7AC43ECF151A9A416861C220BD3",
       "friendly_name": "Travel Was Nav Walking",
@@ -773,6 +790,23 @@
       }
     },
     {
+      "name": "SequenceRestrictionHandles",
+      "guid": "BBD956334ADA9F5D486BD2BE37054535",
+      "friendly_name": "Sequence Restriction Handles",
+      "category": "Group Suspension",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+        "container": "Map",
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "ShadowStrikeState",
       "guid": "F3FFF5EA45B8A7131940B8B3953E3DAA",
       "friendly_name": "Shadow Strike State",
@@ -1067,10 +1101,10 @@
       "name": "EventGraph",
       "kind": "event",
       "guid": "0938E068405C7529F4C0AD94B25DCA3C",
-      "node_count": 26,
-      "pin_count": 86,
-      "connection_count": 28,
-      "exec_connection_count": 12,
+      "node_count": 27,
+      "pin_count": 89,
+      "connection_count": 29,
+      "exec_connection_count": 13,
       "data_connection_count": 16
     },
     {
@@ -1107,10 +1141,10 @@
       "name": "EndShadowStrike",
       "kind": "function",
       "guid": "F39DE54644670227D81B3495130C9DEF",
-      "node_count": 33,
-      "pin_count": 123,
-      "connection_count": 31,
-      "exec_connection_count": 26,
+      "node_count": 34,
+      "pin_count": 126,
+      "connection_count": 32,
+      "exec_connection_count": 27,
       "data_connection_count": 5
     },
     {
@@ -1299,8 +1333,8 @@
       "guid": "35A17107493F404581DE7FA353E4418B",
       "node_count": 32,
       "pin_count": 112,
-      "connection_count": 34,
-      "exec_connection_count": 14,
+      "connection_count": 33,
+      "exec_connection_count": 13,
       "data_connection_count": 20
     },
     {
@@ -1474,6 +1508,26 @@
       "data_connection_count": 2
     },
     {
+      "name": "AcquireSequenceRestrictions",
+      "kind": "function",
+      "guid": "613DD6A64FF3CE73110A52A0FF4E11E7",
+      "node_count": 40,
+      "pin_count": 146,
+      "connection_count": 51,
+      "exec_connection_count": 18,
+      "data_connection_count": 33
+    },
+    {
+      "name": "ReleaseSequenceRestrictions",
+      "kind": "function",
+      "guid": "0EF7490C4552AEFE8185E4B7B2A85085",
+      "node_count": 12,
+      "pin_count": 50,
+      "connection_count": 16,
+      "exec_connection_count": 7,
+      "data_connection_count": 9
+    },
+    {
       "name": "ClearMarkedTargets",
       "kind": "function",
       "guid": "F7E77AC244D4CE4754F193A0977D9868",
@@ -1537,11 +1591,21 @@
       "name": "ConfirmMarkedTargets",
       "kind": "function",
       "guid": "B8BC09AB43D651C6D14699A7F4D7EC7F",
-      "node_count": 21,
-      "pin_count": 85,
-      "connection_count": 22,
+      "node_count": 25,
+      "pin_count": 97,
+      "connection_count": 27,
+      "exec_connection_count": 15,
+      "data_connection_count": 12
+    },
+    {
+      "name": "GetSequenceAffectedEnemies",
+      "kind": "function",
+      "guid": "2B655E71487EC8BA6477C4BA71F5B178",
+      "node_count": 25,
+      "pin_count": 81,
+      "connection_count": 30,
       "exec_connection_count": 11,
-      "data_connection_count": 11
+      "data_connection_count": 19
     },
     {
       "name": "EnableShadowMarkingInput",
@@ -1557,7 +1621,7 @@
   "generated_graphs": [
     {
       "name": "ReceiveBeginPlay",
-      "guid": "6F8792B64A53B8B2C24B94892590F203",
+      "guid": "B7B4339342E52BF0A6B2FDBB4DC1755F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -1566,7 +1630,7 @@
     },
     {
       "name": "ReceiveTick",
-      "guid": "9F18CDB049B76282E0BE7A895E3C15E3",
+      "guid": "3BC766FB45CF641BE1F98D9E24A2BA85",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1575,7 +1639,7 @@
     },
     {
       "name": "ReceiveEndPlay",
-      "guid": "091A10A7452B640B5F9CE49AE2185B9D",
+      "guid": "8ECE24354E9F7DE2A2E75BA31C10CB1B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1584,11 +1648,11 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 49,
+    "authored_graph_count": 52,
     "generated_graph_count": 3,
-    "authored_node_count": 1256,
-    "authored_pin_count": 4176,
-    "authored_connection_count": 1304,
+    "authored_node_count": 1339,
+    "authored_pin_count": 4471,
+    "authored_connection_count": 1407,
     "generated_node_count": 8,
     "generated_pin_count": 23
   },
@@ -1597,6 +1661,11 @@
       "name": "EventGraph",
       "kind": "event",
       "file": "graphs/EventGraph.json"
+    },
+    {
+      "name": "AcquireSequenceRestrictions",
+      "kind": "function",
+      "file": "graphs/AcquireSequenceRestrictions.json"
     },
     {
       "name": "AcquireShadowTravelMovement",
@@ -1709,6 +1778,11 @@
       "file": "graphs/ForceEndShadowStrike.json"
     },
     {
+      "name": "GetSequenceAffectedEnemies",
+      "kind": "function",
+      "file": "graphs/GetSequenceAffectedEnemies.json"
+    },
+    {
       "name": "HandleShadowStrikeInput",
       "kind": "function",
       "file": "graphs/HandleShadowStrikeInput.json"
@@ -1742,6 +1816,11 @@
       "name": "NotifyShadowExecutionFinished",
       "kind": "function",
       "file": "graphs/NotifyShadowExecutionFinished.json"
+    },
+    {
+      "name": "ReleaseSequenceRestrictions",
+      "kind": "function",
+      "file": "graphs/ReleaseSequenceRestrictions.json"
     },
     {
       "name": "ReleaseShadowPlayerAction",

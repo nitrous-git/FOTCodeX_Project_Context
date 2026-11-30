@@ -19,6 +19,7 @@
     "dependencies": [
       "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_SSExecution",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
@@ -27,7 +28,8 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState",
-      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Input/IMC_ShadowStrikeTargeting"
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Input/IMC_ShadowStrikeTargeting",
+      "/Game/CodeX_Restruct/Shared/Managers/BP_EnemyAIManager"
     ],
     "referencers": [
       "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
@@ -314,6 +316,23 @@
         "guid": "546E4A37466BF486F7ED3A8D48B6F1D3",
         "friendly_name": "Shadow Strike Active",
         "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bSuspendGroupDuringSequence",
+        "guid": "5879B6334809D3F60D45DFB758643A7E",
+        "friendly_name": "Suspend Group During Sequence",
+        "category": "Group Suspension",
         "property_flags": 65541,
         "default_value": null,
         "type": {
@@ -820,6 +839,23 @@
         }
       },
       {
+        "name": "SequenceRestrictionHandles",
+        "guid": "BBD956334ADA9F5D486BD2BE37054535",
+        "friendly_name": "Sequence Restriction Handles",
+        "category": "Group Suspension",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+          "container": "Map",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "ShadowStrikeState",
         "guid": "F3FFF5EA45B8A7131940B8B3953E3DAA",
         "friendly_name": "Shadow Strike State",
@@ -1154,6 +1190,8 @@
         "ClearPendingShadowExecutionRequest",
         "RestoreShadowPlayerFlags",
         "CancelShadowMarking",
+        "AcquireSequenceRestrictions",
+        "ReleaseSequenceRestrictions",
         "ClearMarkedTargets",
         "DrawDebugMarkedTargets",
         "ValidateQueuedTarget",
@@ -1161,6 +1199,7 @@
         "DisableShadowMarkingInput",
         "ExecuteNextMarkedTarget",
         "ConfirmMarkedTargets",
+        "GetSequenceAffectedEnemies",
         "EnableShadowMarkingInput"
       ],
       "macros": [],
