@@ -1,0 +1,1291 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "name": "AC_PlayerShadowStrikeComponent1",
+    "package_name": "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1",
+    "package_path": "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components",
+    "object_path": "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1.AC_PlayerShadowStrikeComponent1",
+    "relative_package": "CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1"
+  },
+  "classification": {
+    "category": "FULL_GRAPH",
+    "asset_class": {
+      "package": "/Script/Engine",
+      "name": "Blueprint"
+    },
+    "reason": "Logic-bearing Blueprint class"
+  },
+  "architecture": {
+    "dependencies": [
+      "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/BP_PlayerActionBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_SSExecution",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_ShadowStrike",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/LocomotionAction/BP_PlayerAction_Sprint",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState",
+      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Input/IMC_ShadowStrikeTargeting",
+      "/Game/CodeX_Restruct/Shared/Managers/BP_EnemyAIManager"
+    ],
+    "referencers": [],
+    "non_architecture_dependency_count": 6,
+    "non_architecture_referencer_count": 0
+  },
+  "registry": {
+    "parent_class": "/Script/CoreUObject.Class'/Script/Engine.ActorComponent'",
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1.AC_PlayerShadowStrikeComponent1_C'",
+    "row_structure": null
+  },
+  "blueprint": {
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1.AC_PlayerShadowStrikeComponent1_C'",
+    "parent_class": "/Script/CoreUObject.Class'/Script/Engine.ActorComponent'",
+    "generated_class_object": "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1.AC_PlayerShadowStrikeComponent1_C",
+    "interfaces": [],
+    "components": [],
+    "variables": [
+      {
+        "name": "ActiveBodyTrailComponent",
+        "guid": "8B77D15D4F7B2D992024858C905C0CE8",
+        "friendly_name": "Active Body Trail Component",
+        "category": "Visuals",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraSystem'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AIManagerRef",
+        "guid": "10A3E5734C4667DC1831F8B38889EAB0",
+        "friendly_name": "AIManager Ref",
+        "category": "Group Suspension",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Shared/Managers/BP_EnemyAIManager.BP_EnemyAIManager_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AimConeAngle",
+        "guid": "176F55D94D0BEBB120964D9B9FD3E013",
+        "friendly_name": "Aim Cone Angle",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AimRadius",
+        "guid": "FD88645C4BDF2EDCB91DE393EC7C572A",
+        "friendly_name": "Aim Radius",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AimStartedRealTime",
+        "guid": "4376EA9E4DA138D7D5B62FA460C8B10E",
+        "friendly_name": "Aim Started Real Time",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "AimTimeoutRealTime",
+        "guid": "D04B0E5C42A5CA252A57B5B4F31C5129",
+        "friendly_name": "Aim Timeout Real Time",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ArrivalTolerance",
+        "guid": "D47401AD468082913C16AA929812ABAB",
+        "friendly_name": "Arrival Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ArrivalYawTolerance",
+        "guid": "E9556C8548694C2CFBFCD68F0D5E35C5",
+        "friendly_name": "Arrival Yaw Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bDebugShadowStrike",
+        "guid": "9FDB304F48027E2BF7B79496E035E430",
+        "friendly_name": "Debug Shadow Strike",
+        "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "BodyTrailNiagara",
+        "guid": "3160C599484267EDECD47996866AAF67",
+        "friendly_name": "Body Trail Niagara",
+        "category": "Visuals",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraSystem'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsAimDilation",
+        "guid": "166710F246A4D14F3AC358A7A4C3B28C",
+        "friendly_name": "Owns Aim Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsSpectralCollision",
+        "guid": "F89A5F404D922277431A01894EB2AF36",
+        "friendly_name": "Owns Spectral Collision",
+        "category": "Travel",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsTravelCamera",
+        "guid": "6E20C2F842E58ACE3283DABF1AB74278",
+        "friendly_name": "Owns Travel Camera",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bOwnsTravelMovement",
+        "guid": "ECEEF1FF4E42E1AFB87B86A10AD4CD1D",
+        "friendly_name": "Owns Travel Movement",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousCanBeInterrupted",
+        "guid": "369B3A90422E1F433E9767B1C22C638F",
+        "friendly_name": "Previous Can be Interrupted",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousIgnoreDamageReact",
+        "guid": "C9523C4E43F29F1CDB3B2DB70F1956D3",
+        "friendly_name": "Previous Ignore Damage React",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousTravelControllerYaw",
+        "guid": "8AAC5D9041676B42B07633B99BEA7DE0",
+        "friendly_name": "Previous Travel Controller Yaw",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bShadowStrikeActive",
+        "guid": "8E4C59524B25B4BEC2714485AA4B2406",
+        "friendly_name": "Shadow Strike Active",
+        "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bSuspendGroupDuringSequence",
+        "guid": "9EA50A1C4CBBB1F0A6ABA99477FD032E",
+        "friendly_name": "Suspend Group During Sequence",
+        "category": "Group Suspension",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bTravelWasNavWalking",
+        "guid": "E55D94B24B57C4AF834C22863CDB9858",
+        "friendly_name": "Travel Was Nav Walking",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bUseLineOfSight",
+        "guid": "3BC0C07944151D8AAD1032AA102C8943",
+        "friendly_name": "Use Line Of Sight",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "CameraBoom",
+        "guid": "17DA4164486264421CF0209F21AB270D",
+        "friendly_name": "Camera Boom",
+        "category": "References",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.SpringArmComponent'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ChainConeAngle",
+        "guid": "8D41A337428A153BAFE4A0A062CFB0F1",
+        "friendly_name": "Chain Cone Angle",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ChainCount",
+        "guid": "1FC6977543E77A30F42E7D9A6B6745A2",
+        "friendly_name": "Chain Count",
+        "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ChainRadius",
+        "guid": "B0AB2902498D0195647B9789BF2945A0",
+        "friendly_name": "Chain Radius",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ExecutionEntryDistance",
+        "guid": "3DD7B09946BD5570C170E88AC70965CF",
+        "friendly_name": "Execution Entry Distance",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ExecutionEntrySideOffset",
+        "guid": "A07916FC468AADF89AC5E3AAF9D75D8D",
+        "friendly_name": "Execution Entry Side Offset",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "FollowCamera",
+        "guid": "BAB5922D41AA316E1B8F34A479D17F56",
+        "friendly_name": "Follow Camera",
+        "category": "References",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.CameraComponent'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "GlobalSlowMo",
+        "guid": "2DB72BB24A9FAAA05866A1A7AAE1C60A",
+        "friendly_name": "Global Slow Mo",
+        "category": "Slow motion settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "MarkedTargets",
+        "guid": "451575C04E0962A466C08BA163C6AEDC",
+        "friendly_name": "Marked Targets",
+        "category": "Marking",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": "Array",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "MaxChains",
+        "guid": "53EF38554A171EEBD7CA509E32E0639E",
+        "friendly_name": "Max Chains",
+        "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "MaxHeightDelta",
+        "guid": "38A6B4964B74D418F9EAA297622901B2",
+        "friendly_name": "Max Height Delta",
+        "category": "Targeting settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "MaxMarkedTargets",
+        "guid": "97FC03BB43E32AABF2F88D88C8A86C50",
+        "friendly_name": "Max Marked Targets",
+        "category": "Marking",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "NextTargetIndex",
+        "guid": "8B25FDAA4D020080EDA8649F649AFA6A",
+        "friendly_name": "Next Target Index",
+        "category": "Chain",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "int",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "OwnedRestrictionComponent",
+        "guid": "32CD6817419705726B207FBECDA2D8E6",
+        "friendly_name": "Owned Restriction Component",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "OwnedRestrictionHandle",
+        "guid": "7B268A7A49C440444CCCA4AFF93DD4B4",
+        "friendly_name": "Owned Restriction Handle",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Guid'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "OwnerPlayer",
+        "guid": "26A6F8CE47478F88741A6AADD76F6F29",
+        "friendly_name": "Owner Player",
+        "category": "References",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase.BP_PlayerBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PlayerActionComp",
+        "guid": "05484CDA4CE5E0FD4F5CB99737D53DB2",
+        "friendly_name": "Player Action Comp",
+        "category": "References",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent.BP_PlayerActionComponent_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PlayerGhostMaterial",
+        "guid": "EC2CB0BE4BA800F1A1B64080B1099AE1",
+        "friendly_name": "Player Ghost Material",
+        "category": "Visuals",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.MaterialInstance'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PlayerSlowMoCompensation",
+        "guid": "E697305E4572AFE095114CADE32284F6",
+        "friendly_name": "Player Slow Mo Compensation",
+        "category": "Slow motion settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousCameraLagEnabled",
+        "guid": "3F0DEF2846149ACBEDC662A6E2814E90",
+        "friendly_name": "Previous Camera Lag Enabled",
+        "category": "Camera lag backup",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousCameraLagMaxDistance",
+        "guid": "DEEAB2A34F089099205CA4916DE6713D",
+        "friendly_name": "Previous Camera Lag Max Distance",
+        "category": "Camera lag backup",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousCameraLagSpeed",
+        "guid": "DD764953498A518818CAFEBC832BA34E",
+        "friendly_name": "Previous Camera Lag Speed",
+        "category": "Camera lag backup",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousGlobalDilation",
+        "guid": "BD4B9C934A72862B2A028C94097BE7A9",
+        "friendly_name": "Previous Global Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousPlayerDilation",
+        "guid": "E5853A5A4E1BFC34A8436896ABA1106C",
+        "friendly_name": "Previous Player Dilation",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousSelectedTarget",
+        "guid": "4AA32C9F4A50628708178EB4EA4CB101",
+        "friendly_name": "Previous Selected Target",
+        "category": "Runtime state",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ReservedShadowTarget",
+        "guid": "FBA4548C47C6C2B239B914ACA389913C",
+        "friendly_name": "Reserved Shadow Target",
+        "category": "Default",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SavedCapsuleCollisionEnabled",
+        "guid": "6F597262438B5C38E570CA9927E4A259",
+        "friendly_name": "Saved Capsule Collision Enabled",
+        "category": "Travel",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "byte",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Enum'/Script/Engine.ECollisionEnabled'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SelectedTarget",
+        "guid": "6A3A77B34A228E4B714A46AC93F1C611",
+        "friendly_name": "Selected Target",
+        "category": "Runtime state",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SequenceRestrictionHandles",
+        "guid": "3B9ACD974D06C69C8522EFA6845BBE6F",
+        "friendly_name": "Sequence Restriction Handles",
+        "category": "Group Suspension",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/FOTCodeX_11142026.CombatActionRestrictionComponent'",
+          "container": "Map",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowStrikeState",
+        "guid": "937863B545A8ECAA14DA88BFEFD792C9",
+        "friendly_name": "Shadow Strike State",
+        "category": "Runtime state",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "byte",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.UserDefinedEnum'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Enum/E_ShadowStrikeState.E_ShadowStrikeState'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowTravelCameraLagMaxDistance",
+        "guid": "06F125014C3B2BE2B92192A6B81A6110",
+        "friendly_name": "Shadow Travel Camera Lag Max Distance",
+        "category": "Camera lag backup",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "ShadowTravelCameraLagSpeed",
+        "guid": "7C20129449FE757F8D9CD291C0BE1DF4",
+        "friendly_name": "Shadow Travel Camera Lag Speed",
+        "category": "Camera lag backup",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SpectralTraceRadius",
+        "guid": "4EA6A22A418E936C2A1084A00DDB155B",
+        "friendly_name": "Spectral Trace Radius",
+        "category": "Travel",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TargetAtDeparture",
+        "guid": "74B206A64C61B24F50CF10B751DF32E5",
+        "friendly_name": "Target at Departure",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TargetDisplacementTolerance",
+        "guid": "BCC3AF874457A84B83005287BD6405C2",
+        "friendly_name": "Target Displacement Tolerance",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TargetingComp",
+        "guid": "5892FCDD4E7A0E63E8FEC4BBFF21F9B4",
+        "friendly_name": "Targeting Comp",
+        "category": "References",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerTargetingComponent.AC_PlayerTargetingComponent_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TargetOverlayMaterial",
+        "guid": "7053DFE3438870A898F307BACADA05C4",
+        "friendly_name": "Target Overlay Material",
+        "category": "Visuals",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.MaterialInstance'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelAlpha",
+        "guid": "CF483D4F4C4B0EE807888889C923D535",
+        "friendly_name": "Travel Alpha",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelApproachYaw",
+        "guid": "4378435B413C1B909A2E85B6FE2A9A32",
+        "friendly_name": "Travel Approach Yaw",
+        "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelDuration",
+        "guid": "B33FDE584D0AC9AC22B057889640005D",
+        "friendly_name": "Travel Duration",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "real",
+          "sub_category": "double",
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelEndLocation",
+        "guid": "F76B26554321AD0708B176B2B57938CA",
+        "friendly_name": "Travel End Location",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelEndRotation",
+        "guid": "393BCDFC42E626B805D11CA45BA0184A",
+        "friendly_name": "Travel End Rotation",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Rotator'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelInputController",
+        "guid": "EE0CCD2040247183183ADCBE75BE4363",
+        "friendly_name": "Travel Input Controller",
+        "category": "Default",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.Controller'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelStartLocation",
+        "guid": "04C449464E5E4BC624146BA7F6BF9620",
+        "friendly_name": "Travel Start Location",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Vector'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelStartRotation",
+        "guid": "8AAE478A476FEF77A75B4AA0BA77DEF0",
+        "friendly_name": "Travel Start Rotation",
+        "category": "Travel Settings",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "struct",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.ScriptStruct'/Script/CoreUObject.Rotator'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "TravelTarget",
+        "guid": "6FF482DA453639457743EDA2643ACD82",
+        "friendly_name": "Travel Target",
+        "category": "Travel Settings",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "UsedTargets",
+        "guid": "A26CFCFD4E22333F2399A79682082172",
+        "friendly_name": "Used Targets",
+        "category": "Runtime state",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.Actor'",
+          "container": "Array",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      }
+    ],
+    "graphs": {
+      "event_graphs": [
+        "EventGraph"
+      ],
+      "functions": [
+        "ReleaseShadowTravelCollision",
+        "CanMaterializeAtLocation",
+        "AcquireShadowTravelCollision",
+        "ValidateSpectralTravelPath",
+        "AcquireSequenceRestrictions",
+        "ReleaseSequenceRestrictions",
+        "GetSequenceAffectedEnemies",
+        "ExecuteNextMarkedTarget",
+        "ValidateQueuedTarget",
+        "ConfirmMarkedTargets",
+        "ClearMarkedTargets",
+        "DrawDebugMarkedTargets",
+        "CancelShadowMarking",
+        "DisableShadowMarkingInput",
+        "EnableShadowMarkingInput",
+        "ToggleMarkedTarget",
+        "RestoreShadowPlayerFlags",
+        "ClearPendingShadowExecutionRequest",
+        "HasAuthorizedShadowExecutionRequest",
+        "TrySetShadowTravelEntry",
+        "MatchesShadowExecutionRequest",
+        "ReleaseShadowTravelMovement",
+        "AcquireShadowTravelMovement",
+        "HasReachedShadowTravelPose",
+        "CancelOwnedShadowExecution",
+        "UpdateShadowExecution",
+        "ReleaseShadowPlayerAction",
+        "ValidateShadowTravelStep",
+        "UpdateShadowAim",
+        "CaptureShadowStrikeState",
+        "TryReserveShadowStrikeTarget",
+        "ReleaseShadowStrikeTarget",
+        "NotifyShadowExecutionFinished",
+        "StartExecutionOnTarget",
+        "RestoreCameraLag",
+        "ForceEndShadowStrike",
+        "FinishShadowTravel",
+        "UpdateShadowTravel",
+        "StartShadowTravel",
+        "RestoreTimeDilationBeforeTravel",
+        "ConfirmSelectedTarget",
+        "HasShadowStrikeLineOfSight",
+        "ScoreShadowStrikeCandidate",
+        "IsValidShadowStrikeCandidate",
+        "ApplyTargetVisual",
+        "ClearTargetVisual",
+        "FindBestShadowStrikeTarget",
+        "DrawDebugSelectedTarget",
+        "UpdateSelectedShadowStrikeTarget",
+        "SwitchToShadowStrikeCameraMode",
+        "ApplyPlayerShadowVisuals",
+        "EndShadowStrike",
+        "EnterAimMode",
+        "CanStartShadowStrike",
+        "HandleShadowStrikeInput"
+      ],
+      "macros": [],
+      "delegates": [],
+      "generated_graphs": [
+        "ReceiveBeginPlay_0",
+        "ReceiveTick_0",
+        "ReceiveEndPlay_0"
+      ]
+    },
+    "extraction_status": {
+      "parent_class": "complete",
+      "generated_class": "complete",
+      "interfaces": "best_effort",
+      "components": "not_applicable",
+      "member_variables": "complete",
+      "graph_inventory": "complete",
+      "graph_nodes": "complete"
+    },
+    "graph_source": {
+      "index": "blueprint_graphs.json",
+      "raw_t3d": "_raw/blueprint.t3d",
+      "graph_directory": "graphs"
+    }
+  }
+}

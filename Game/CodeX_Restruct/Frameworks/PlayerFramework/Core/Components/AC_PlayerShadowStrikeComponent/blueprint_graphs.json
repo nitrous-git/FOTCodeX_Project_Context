@@ -195,6 +195,23 @@
       }
     },
     {
+      "name": "bOwnsSpectralCollision",
+      "guid": "33D9C7F24EE56DE495D80BA5BC519614",
+      "friendly_name": "Owns Spectral Collision",
+      "category": "Travel",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bOwnsTravelCamera",
       "guid": "CD873ED04396D5FABAEA248B70E5031F",
       "friendly_name": "Owns Travel Camera",
@@ -790,6 +807,23 @@
       }
     },
     {
+      "name": "SavedCapsuleCollisionEnabled",
+      "guid": "6C254F7D40D4AD8B2EB6B69F3D94F7DE",
+      "friendly_name": "Saved Capsule Collision Enabled",
+      "category": "Travel",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "byte",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.Enum'/Script/Engine.ECollisionEnabled'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "SelectedTarget",
       "guid": "6F3D8C3341B8527AEC3700B69B7531E0",
       "friendly_name": "Selected Target",
@@ -863,6 +897,23 @@
       "friendly_name": "Shadow Travel Camera Lag Speed",
       "category": "Camera lag backup",
       "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "SpectralTraceRadius",
+      "guid": "D0B283A847CD652ED94030B64F1863F2",
+      "friendly_name": "Spectral Trace Radius",
+      "category": "Travel",
+      "property_flags": 5,
       "default_value": null,
       "type": {
         "category": "real",
@@ -1158,11 +1209,11 @@
       "name": "EndShadowStrike",
       "kind": "function",
       "guid": "F39DE54644670227D81B3495130C9DEF",
-      "node_count": 34,
-      "pin_count": 126,
-      "connection_count": 32,
-      "exec_connection_count": 27,
-      "data_connection_count": 5
+      "node_count": 36,
+      "pin_count": 134,
+      "connection_count": 35,
+      "exec_connection_count": 29,
+      "data_connection_count": 6
     },
     {
       "name": "ApplyPlayerShadowVisuals",
@@ -1298,21 +1349,21 @@
       "name": "UpdateShadowTravel",
       "kind": "function",
       "guid": "A7A1754E4C45020D5736BC9BC902E4D6",
-      "node_count": 55,
-      "pin_count": 203,
-      "connection_count": 59,
-      "exec_connection_count": 23,
-      "data_connection_count": 36
+      "node_count": 61,
+      "pin_count": 221,
+      "connection_count": 64,
+      "exec_connection_count": 26,
+      "data_connection_count": 38
     },
     {
       "name": "FinishShadowTravel",
       "kind": "function",
       "guid": "EE17C24B4A45F110E23ED883BE296BA4",
-      "node_count": 22,
-      "pin_count": 82,
-      "connection_count": 24,
-      "exec_connection_count": 17,
-      "data_connection_count": 7
+      "node_count": 27,
+      "pin_count": 98,
+      "connection_count": 30,
+      "exec_connection_count": 20,
+      "data_connection_count": 10
     },
     {
       "name": "ForceEndShadowStrike",
@@ -1439,7 +1490,7 @@
       "kind": "function",
       "guid": "C705043E4932D9492212209CBA8E1541",
       "node_count": 28,
-      "pin_count": 84,
+      "pin_count": 85,
       "connection_count": 31,
       "exec_connection_count": 3,
       "data_connection_count": 28
@@ -1448,21 +1499,21 @@
       "name": "AcquireShadowTravelMovement",
       "kind": "function",
       "guid": "82101BA445A1721067D175BD37124255",
-      "node_count": 36,
-      "pin_count": 110,
-      "connection_count": 43,
-      "exec_connection_count": 20,
-      "data_connection_count": 23
+      "node_count": 37,
+      "pin_count": 114,
+      "connection_count": 45,
+      "exec_connection_count": 21,
+      "data_connection_count": 24
     },
     {
       "name": "ReleaseShadowTravelMovement",
       "kind": "function",
       "guid": "EC3B4EF84576F1956C9879A475A43BDD",
-      "node_count": 22,
-      "pin_count": 76,
-      "connection_count": 24,
-      "exec_connection_count": 12,
-      "data_connection_count": 12
+      "node_count": 25,
+      "pin_count": 83,
+      "connection_count": 26,
+      "exec_connection_count": 13,
+      "data_connection_count": 13
     },
     {
       "name": "MatchesShadowExecutionRequest",
@@ -1478,11 +1529,11 @@
       "name": "TrySetShadowTravelEntry",
       "kind": "function",
       "guid": "912688564160C7427C5D7C9ED98E1DBE",
-      "node_count": 115,
-      "pin_count": 436,
-      "connection_count": 117,
+      "node_count": 116,
+      "pin_count": 442,
+      "connection_count": 109,
       "exec_connection_count": 18,
-      "data_connection_count": 99
+      "data_connection_count": 91
     },
     {
       "name": "HasAuthorizedShadowExecutionRequest",
@@ -1525,6 +1576,16 @@
       "data_connection_count": 2
     },
     {
+      "name": "ValidateSpectralTravelPath",
+      "kind": "function",
+      "guid": "7F98C0104D2D6F7C2AEFE5A161F12B41",
+      "node_count": 13,
+      "pin_count": 74,
+      "connection_count": 16,
+      "exec_connection_count": 5,
+      "data_connection_count": 11
+    },
+    {
       "name": "AcquireSequenceRestrictions",
       "kind": "function",
       "guid": "613DD6A64FF3CE73110A52A0FF4E11E7",
@@ -1563,6 +1624,16 @@
       "connection_count": 12,
       "exec_connection_count": 3,
       "data_connection_count": 9
+    },
+    {
+      "name": "RecoverInterruptedShadowTravel",
+      "kind": "function",
+      "guid": "5ACA76974B9D92699A78EFB4D9B45CEB",
+      "node_count": 14,
+      "pin_count": 44,
+      "connection_count": 13,
+      "exec_connection_count": 6,
+      "data_connection_count": 7
     },
     {
       "name": "ValidateQueuedTarget",
@@ -1615,6 +1686,36 @@
       "data_connection_count": 12
     },
     {
+      "name": "AcquireShadowTravelCollision",
+      "kind": "function",
+      "guid": "27C69F164FB4619BCE86E28AF82A41D4",
+      "node_count": 17,
+      "pin_count": 45,
+      "connection_count": 16,
+      "exec_connection_count": 8,
+      "data_connection_count": 8
+    },
+    {
+      "name": "CanMaterializeAtLocation",
+      "kind": "function",
+      "guid": "C39352A94D85B308B80892986BD2149E",
+      "node_count": 20,
+      "pin_count": 65,
+      "connection_count": 17,
+      "exec_connection_count": 2,
+      "data_connection_count": 15
+    },
+    {
+      "name": "ReleaseShadowTravelCollision",
+      "kind": "function",
+      "guid": "143D2F944DEE0E1873A6EA9CBEBD5E60",
+      "node_count": 11,
+      "pin_count": 28,
+      "connection_count": 11,
+      "exec_connection_count": 6,
+      "data_connection_count": 5
+    },
+    {
       "name": "GetSequenceAffectedEnemies",
       "kind": "function",
       "guid": "2B655E71487EC8BA6477C4BA71F5B178",
@@ -1638,7 +1739,7 @@
   "generated_graphs": [
     {
       "name": "ReceiveBeginPlay",
-      "guid": "0F577D414B4CE24FF112789E7681DCE2",
+      "guid": "E8CF5735428ED7CBF9A5668F2611BF4A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -1647,7 +1748,7 @@
     },
     {
       "name": "ReceiveTick",
-      "guid": "F0CEEA4D47586A878A11BD93EA9D3579",
+      "guid": "DCCE387D465A7246276778B17B60D8AD",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1656,7 +1757,7 @@
     },
     {
       "name": "ReceiveEndPlay",
-      "guid": "909972B945828B5D40774B97BD5AF99F",
+      "guid": "AC5D32264C13BD5C65E0F68AC5E82607",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -1665,11 +1766,11 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 52,
+    "authored_graph_count": 57,
     "generated_graph_count": 3,
-    "authored_node_count": 1363,
-    "authored_pin_count": 4551,
-    "authored_connection_count": 1404,
+    "authored_node_count": 1456,
+    "authored_pin_count": 4867,
+    "authored_connection_count": 1487,
     "generated_node_count": 8,
     "generated_pin_count": 23
   },
@@ -1683,6 +1784,11 @@
       "name": "AcquireSequenceRestrictions",
       "kind": "function",
       "file": "graphs/AcquireSequenceRestrictions.json"
+    },
+    {
+      "name": "AcquireShadowTravelCollision",
+      "kind": "function",
+      "file": "graphs/AcquireShadowTravelCollision.json"
     },
     {
       "name": "AcquireShadowTravelMovement",
@@ -1708,6 +1814,11 @@
       "name": "CancelShadowMarking",
       "kind": "function",
       "file": "graphs/CancelShadowMarking.json"
+    },
+    {
+      "name": "CanMaterializeAtLocation",
+      "kind": "function",
+      "file": "graphs/CanMaterializeAtLocation.json"
     },
     {
       "name": "CanStartShadowStrike",
@@ -1835,6 +1946,11 @@
       "file": "graphs/NotifyShadowExecutionFinished.json"
     },
     {
+      "name": "RecoverInterruptedShadowTravel",
+      "kind": "function",
+      "file": "graphs/RecoverInterruptedShadowTravel.json"
+    },
+    {
       "name": "ReleaseSequenceRestrictions",
       "kind": "function",
       "file": "graphs/ReleaseSequenceRestrictions.json"
@@ -1848,6 +1964,11 @@
       "name": "ReleaseShadowStrikeTarget",
       "kind": "function",
       "file": "graphs/ReleaseShadowStrikeTarget.json"
+    },
+    {
+      "name": "ReleaseShadowTravelCollision",
+      "kind": "function",
+      "file": "graphs/ReleaseShadowTravelCollision.json"
     },
     {
       "name": "ReleaseShadowTravelMovement",
@@ -1933,6 +2054,11 @@
       "name": "ValidateShadowTravelStep",
       "kind": "function",
       "file": "graphs/ValidateShadowTravelStep.json"
+    },
+    {
+      "name": "ValidateSpectralTravelPath",
+      "kind": "function",
+      "file": "graphs/ValidateSpectralTravelPath.json"
     }
   ]
 }
