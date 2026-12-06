@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "name": "AC_EnemyCombat_Elite",
+    "package_name": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
+    "package_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite",
+    "object_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite.AC_EnemyCombat_Elite",
+    "relative_package": "CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite"
+  },
+  "classification": {
+    "category": "FULL_GRAPH",
+    "asset_class": {
+      "package": "/Script/Engine",
+      "name": "Blueprint"
+    },
+    "reason": "Logic-bearing Blueprint class"
+  },
+  "architecture": {
+    "dependencies": [
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Blueprints/BPI_EnemyCombat",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatProfile",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_Enemy_CombatStyleMode"
+    ],
+    "referencers": [
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/BP_Enemy_Elite"
+    ],
+    "non_architecture_dependency_count": 0,
+    "non_architecture_referencer_count": 0
+  },
+  "registry": {
+    "parent_class": "/Script/CoreUObject.Class'/Script/Engine.ActorComponent'",
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite.AC_EnemyCombat_Elite_C'",
+    "row_structure": null
+  },
+  "blueprint": {
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite.AC_EnemyCombat_Elite_C'",
+    "parent_class": "/Script/CoreUObject.Class'/Script/Engine.ActorComponent'",
+    "generated_class_object": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite.AC_EnemyCombat_Elite_C",
+    "interfaces": [],
+    "components": [],
+    "variables": [
+      {
+        "name": "bDebugElite",
+        "guid": "D9735CB342AEBB91F6FC6CBA11E49DED",
+        "friendly_name": "Debug Elite",
+        "category": "INVTEXT(\"Elite\")",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "EliteCombatProfile",
+        "guid": "9E6B4C4A4F26E52D64458BB24632B0C5",
+        "friendly_name": "Elite Combat Profile",
+        "category": "INVTEXT(\"Elite\")",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatProfile.DA_EliteCombatProfile_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "OwnerEnemy",
+        "guid": "8BC91CA64A365F00AC8F60950F7AC9C2",
+        "friendly_name": "Owner Enemy",
+        "category": "Default",
+        "property_flags": 67589,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase.BP_EnemyBase_C'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      }
+    ],
+    "graphs": {
+      "event_graphs": [
+        "EventGraph"
+      ],
+      "functions": [
+        "LogEliteEvent"
+      ],
+      "macros": [],
+      "delegates": [],
+      "generated_graphs": [
+        "Combat_BeginObserver",
+        "Combat_EndAttacker",
+        "Combat_EndObserver",
+        "Combat_UpdateObserver",
+        "Combat_UpdateAttacker",
+        "Combat_BeginAttacker",
+        "Combat_Interrupt",
+        "Combat_InitializeProfileFromStyle",
+        "ReceiveBeginPlay",
+        "Combat_OnAttackFinished",
+        "ReceiveEndPlay",
+        "Combat_CanAttackPlayer",
+        "Combat_ApplyProfile"
+      ]
+    },
+    "extraction_status": {
+      "parent_class": "complete",
+      "generated_class": "complete",
+      "interfaces": "best_effort",
+      "components": "not_applicable",
+      "member_variables": "complete",
+      "graph_inventory": "complete",
+      "graph_nodes": "complete"
+    },
+    "graph_source": {
+      "index": "blueprint_graphs.json",
+      "raw_t3d": "_raw/blueprint.t3d",
+      "graph_directory": "graphs"
+    }
+  }
+}

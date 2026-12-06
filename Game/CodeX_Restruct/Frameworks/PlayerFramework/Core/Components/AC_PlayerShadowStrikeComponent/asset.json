@@ -45,7 +45,7 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/BP_PlayerActionComponent",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/InventoryPreview/BP_PlayerBase_InventoryPreview"
     ],
-    "non_architecture_dependency_count": 6,
+    "non_architecture_dependency_count": 8,
     "non_architecture_referencer_count": 0
   },
   "registry": {
@@ -299,6 +299,23 @@
         }
       },
       {
+        "name": "bOwnsSpectralVisuals",
+        "guid": "00B5FC864DFE3F2497F652A2751DFEAC",
+        "friendly_name": "Owns Spectral Visuals",
+        "category": "Presentation",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "bOwnsTravelCamera",
         "guid": "CD873ED04396D5FABAEA248B70E5031F",
         "friendly_name": "Owns Travel Camera",
@@ -320,6 +337,23 @@
         "guid": "D451374B4EA30765CE1C30B340F6D850",
         "friendly_name": "Owns Travel Movement",
         "category": "Default",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bPreviousBaseBodyVisibility",
+        "guid": "CB998FB742CDACE2787322817873895F",
+        "friendly_name": "Previous Base Body Visibility",
+        "category": "Presentation",
         "property_flags": 65541,
         "default_value": null,
         "type": {
@@ -826,6 +860,40 @@
         }
       },
       {
+        "name": "PreviousOutfitVisibility",
+        "guid": "E878ADC847C2122CDCD5E88133FA25A3",
+        "friendly_name": "Previous Outfit Visibility",
+        "category": "Presentation",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.SkeletalMeshComponent'",
+          "container": "Map",
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "PreviousOverlayMaterial",
+        "guid": "8C28D5674835B95718AAEF8699142B44",
+        "friendly_name": "Previous Overlay Material",
+        "category": "Presentation",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.MaterialInterface'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "PreviousPlayerDilation",
         "guid": "0701805A43FCCF5609CE3CA40603126E",
         "friendly_name": "Previous Player Dilation",
@@ -979,6 +1047,23 @@
         }
       },
       {
+        "name": "SpectralOverlayMaterial",
+        "guid": "A0E9CC834D341E32D6DD0F864CC1E9DB",
+        "friendly_name": "Spectral Overlay Material",
+        "category": "Presentation",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.MaterialInterface'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
         "name": "SpectralTraceRadius",
         "guid": "D0B283A847CD652ED94030B64F1863F2",
         "friendly_name": "Spectral Trace Radius",
@@ -989,6 +1074,40 @@
           "category": "real",
           "sub_category": "double",
           "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SpectralTrailComponent",
+        "guid": "2D9D3BCF47C08355153D2288D30ED2C0",
+        "friendly_name": "Spectral Trail Component",
+        "category": "Presentation",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraComponent'",
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "SpectralTrailSystem",
+        "guid": "91C7BF994D363B8D7A10D78E19DB3FEF",
+        "friendly_name": "Spectral Trail System",
+        "category": "Presentation",
+        "property_flags": 5,
+        "default_value": null,
+        "type": {
+          "category": "object",
+          "sub_category": null,
+          "sub_category_object": "/Script/CoreUObject.Class'/Script/Niagara.NiagaraSystem'",
           "container": null,
           "is_reference": false,
           "is_const": false,
@@ -1296,7 +1415,14 @@
         "ReleaseShadowTravelCollision",
         "RecoverInterruptedShadowTravel",
         "PrepareTraversalDeviceForShadowTravel",
-        "PrepareTraversalHomingForShadowTravel"
+        "PrepareTraversalHomingForShadowTravel",
+        "CaptureSpectralVisualState",
+        "StartSpectralTrail",
+        "StopSpectralTrail",
+        "EnterSpectralTravelVisuals",
+        "EnterSpectralExecutionVisuals",
+        "RestoreSpectralVisuals",
+        "IncludeActiveAutonomousEnemies"
       ],
       "macros": [],
       "delegates": [],

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "name": "AIController_EliteEnemy",
+    "package_name": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy",
+    "package_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite",
+    "object_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.AIController_EliteEnemy",
+    "relative_package": "CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy"
+  },
+  "classification": {
+    "category": "FULL_GRAPH",
+    "asset_class": {
+      "package": "/Script/Engine",
+      "name": "Blueprint"
+    },
+    "reason": "Logic-bearing Blueprint class"
+  },
+  "architecture": {
+    "dependencies": [
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BehaviorTree/AIController_BasicEnemy",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BT_EliteEnemy",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState"
+    ],
+    "referencers": [
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/BP_Enemy_Elite"
+    ],
+    "non_architecture_dependency_count": 1,
+    "non_architecture_referencer_count": 0
+  },
+  "registry": {
+    "parent_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BehaviorTree/AIController_BasicEnemy.AIController_BasicEnemy_C'",
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.AIController_EliteEnemy_C'",
+    "row_structure": null
+  },
+  "blueprint": {
+    "generated_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.AIController_EliteEnemy_C'",
+    "parent_class": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BehaviorTree/AIController_BasicEnemy.AIController_BasicEnemy_C'",
+    "generated_class_object": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.AIController_EliteEnemy_C",
+    "interfaces": [],
+    "components": [
+      {
+        "name": "PathFollowingComponent",
+        "class": "PathFollowingComponent",
+        "parent": "AIController_EliteEnemy",
+        "inherited": true,
+        "native": true,
+        "root_component": false,
+        "scene_component": false,
+        "template_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.Default__AIController_EliteEnemy_C:PathFollowingComponent"
+      },
+      {
+        "name": "TransformComponent",
+        "class": "SceneComponent",
+        "parent": "AIController_EliteEnemy",
+        "inherited": true,
+        "native": true,
+        "root_component": true,
+        "scene_component": true,
+        "template_path": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/AIController_EliteEnemy.Default__AIController_EliteEnemy_C:TransformComponent0"
+      }
+    ],
+    "variables": [],
+    "graphs": {
+      "event_graphs": [
+        "EventGraph"
+      ],
+      "functions": [
+        "StartCombatAI",
+        "LogEliteAIEvent",
+        "StopCombatAI",
+        "UserConstructionScript"
+      ],
+      "macros": [],
+      "delegates": [],
+      "generated_graphs": []
+    },
+    "extraction_status": {
+      "parent_class": "complete",
+      "generated_class": "complete",
+      "interfaces": "best_effort",
+      "components": "complete",
+      "member_variables": "complete",
+      "graph_inventory": "complete",
+      "graph_nodes": "complete"
+    },
+    "graph_source": {
+      "index": "blueprint_graphs.json",
+      "raw_t3d": "_raw/blueprint.t3d",
+      "graph_directory": "graphs"
+    }
+  }
+}
