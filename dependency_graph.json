@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "node_count": 493,
-  "edge_count": 1519,
+  "node_count": 498,
+  "edge_count": 1530,
   "edges": [
     {
       "from": "/Game/CodeX_Restruct/Core/Controllers/BP_CPC_PlayerController",
@@ -2028,6 +2028,10 @@
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BehaviorTree/BB_BasicEnemy"
     },
     {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BB_EliteEnemy",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
+    },
+    {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BT_EliteEnemy",
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BTTask/BTTask_Attacker"
     },
@@ -2058,6 +2062,26 @@
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BT_EliteEnemy",
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BB_EliteEnemy"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BTTask_EliteExecuteAction",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BTTask_EliteExecuteAction",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/BP_EliteActionRuntime"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BTTask_EliteExecuteAction",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BTTask_EliteSelectAction",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/Elite/BTTask_EliteSelectAction",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
     },
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Animations/ABP/ABP_Enemy",
@@ -2445,11 +2469,23 @@
     },
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
+      "to": "/Game/CodeX_Restruct/Frameworks/BossFramework/Core/Struct/S_AttackContext"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Blueprints/BPI_EnemyCombat"
     },
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/BP_EnemyBase"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/BP_EliteActionRuntime"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
     },
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
@@ -2462,6 +2498,14 @@
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
       "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Enum/E_EnemyState"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/BP_EliteActionRuntime",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
+    },
+    {
+      "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatProfile",
+      "to": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction"
     },
     {
       "from": "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/NewDA/DA_Enemy_GroupMeleeProfile",

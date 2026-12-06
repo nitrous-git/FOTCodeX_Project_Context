@@ -8,6 +8,23 @@
   },
   "variables": [
     {
+      "name": "ActiveActionRuntime",
+      "guid": "ADAD27B547AD375B8531E8A632115E6B",
+      "friendly_name": "Active Action Runtime",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/BP_EliteActionRuntime.BP_EliteActionRuntime_C'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bDebugElite",
       "guid": "D9735CB342AEBB91F6FC6CBA11E49DED",
       "friendly_name": "Debug Elite",
@@ -19,6 +36,40 @@
         "sub_category": null,
         "sub_category_object": null,
         "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "CooldownActions",
+      "guid": "DF418B444E277C3E0F86D89591B6E3DB",
+      "friendly_name": "Cooldown Actions",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/Engine.BlueprintGeneratedClass'/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/DataAssets/Elite/DA_EliteCombatAction.DA_EliteCombatAction_C'",
+        "container": "Array",
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "CooldownExpirations",
+      "guid": "1F7E165E4D6B71CC2522CEA30F5AAB3A",
+      "friendly_name": "Cooldown Expirations",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": "Array",
         "is_reference": false,
         "is_const": false,
         "is_weak_pointer": false
@@ -42,6 +93,40 @@
       }
     },
     {
+      "name": "LastSelectionDiagnostic",
+      "guid": "AFF15ED748B9CA67EFEFEAB34F57B9B7",
+      "friendly_name": "Last Selection Diagnostic",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "string",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "OnEliteActionFinished",
+      "guid": "9DFC8DA748BB3D17661E3CBE0BFF240D",
+      "friendly_name": "On Elite Action Finished",
+      "category": "Default",
+      "property_flags": 17592454545413,
+      "default_value": null,
+      "type": {
+        "category": "mcdelegate",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "OwnerEnemy",
       "guid": "8BC91CA64A365F00AC8F60950F7AC9C2",
       "friendly_name": "Owner Enemy",
@@ -57,15 +142,162 @@
         "is_const": false,
         "is_weak_pointer": false
       }
+    },
+    {
+      "name": "RecoveryUntil",
+      "guid": "056DD3AC4BEF0C89C7E9BCA4E02E3919",
+      "friendly_name": "Recovery Until",
+      "category": "Default",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
     }
   ],
   "graphs": [
     {
+      "name": "OnEliteActionFinished",
+      "kind": "delegate",
+      "guid": "31CB773F465A3CECE05B128B67C81B51",
+      "node_count": 1,
+      "pin_count": 3,
+      "connection_count": 0,
+      "exec_connection_count": 0,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CanKeepAction",
+      "kind": "function",
+      "guid": "A50168B344EE60481A3F928F15365FEF",
+      "node_count": 37,
+      "pin_count": 101,
+      "connection_count": 36,
+      "exec_connection_count": 18,
+      "data_connection_count": 18
+    },
+    {
+      "name": "FinalizeAction",
+      "kind": "function",
+      "guid": "643AAD1B41F31461208C1F9D62C3AC16",
+      "node_count": 132,
+      "pin_count": 432,
+      "connection_count": 170,
+      "exec_connection_count": 51,
+      "data_connection_count": 119
+    },
+    {
+      "name": "CancelCurrentAction",
+      "kind": "function",
+      "guid": "B9530DAD460AB8919799FF856453D317",
+      "node_count": 13,
+      "pin_count": 49,
+      "connection_count": 18,
+      "exec_connection_count": 5,
+      "data_connection_count": 13
+    },
+    {
+      "name": "CheckActiveAction",
+      "kind": "function",
+      "guid": "6996B060478A1835AF10DFB589823E01",
+      "node_count": 41,
+      "pin_count": 143,
+      "connection_count": 51,
+      "exec_connection_count": 15,
+      "data_connection_count": 36
+    },
+    {
+      "name": "TryStartAction",
+      "kind": "function",
+      "guid": "713BBFA64027836F2064EDB7BA326CB1",
+      "node_count": 214,
+      "pin_count": 705,
+      "connection_count": 284,
+      "exec_connection_count": 86,
+      "data_connection_count": 198
+    },
+    {
+      "name": "ApplyActionCooldown",
+      "kind": "function",
+      "guid": "247B38C84150A7E4E2CB8393E675BED8",
+      "node_count": 15,
+      "pin_count": 51,
+      "connection_count": 19,
+      "exec_connection_count": 4,
+      "data_connection_count": 15
+    },
+    {
+      "name": "GetActionCooldownRemaining",
+      "kind": "function",
+      "guid": "F9974CCC4272F389491868BDD2941889",
+      "node_count": 25,
+      "pin_count": 74,
+      "connection_count": 27,
+      "exec_connection_count": 5,
+      "data_connection_count": 22
+    },
+    {
+      "name": "IsActionInProgress",
+      "kind": "function",
+      "guid": "4F582E374FB6A351974720A299639E09",
+      "node_count": 4,
+      "pin_count": 9,
+      "connection_count": 2,
+      "exec_connection_count": 1,
+      "data_connection_count": 1
+    },
+    {
+      "name": "GetAvailableActions",
+      "kind": "function",
+      "guid": "CB69BE944BB819BEBE97889CF250DACF",
+      "node_count": 40,
+      "pin_count": 131,
+      "connection_count": 49,
+      "exec_connection_count": 16,
+      "data_connection_count": 33
+    },
+    {
+      "name": "CanExecuteAction",
+      "kind": "function",
+      "guid": "967B153B41FB1F224521178EECF26858",
+      "node_count": 93,
+      "pin_count": 285,
+      "connection_count": 111,
+      "exec_connection_count": 36,
+      "data_connection_count": 75
+    },
+    {
+      "name": "ValidateActionDefinition",
+      "kind": "function",
+      "guid": "638295E946427C12EC9172A9424D9763",
+      "node_count": 129,
+      "pin_count": 398,
+      "connection_count": 155,
+      "exec_connection_count": 33,
+      "data_connection_count": 122
+    },
+    {
+      "name": "GetCombatTarget",
+      "kind": "function",
+      "guid": "38EB52494DD6EBB08F57189CF4B0D970",
+      "node_count": 13,
+      "pin_count": 38,
+      "connection_count": 13,
+      "exec_connection_count": 5,
+      "data_connection_count": 8
+    },
+    {
       "name": "LogEliteEvent",
       "kind": "function",
       "guid": "E9A051D4438BEEF6551F129C4745C39A",
-      "node_count": 34,
-      "pin_count": 123,
+      "node_count": 15,
+      "pin_count": 55,
       "connection_count": 14,
       "exec_connection_count": 4,
       "data_connection_count": 10
@@ -74,17 +306,17 @@
       "name": "EventGraph",
       "kind": "event",
       "guid": "E86C31604BB173E657E158976DDD599E",
-      "node_count": 297,
-      "pin_count": 955,
-      "connection_count": 29,
-      "exec_connection_count": 15,
-      "data_connection_count": 14
+      "node_count": 50,
+      "pin_count": 138,
+      "connection_count": 33,
+      "exec_connection_count": 17,
+      "data_connection_count": 16
     }
   ],
   "generated_graphs": [
     {
       "name": "Combat_BeginObserver",
-      "guid": "AF985F034642B839CD92E9BCAA8EF20D",
+      "guid": "207E27464E7A5083DBE1C7BE15DF078C",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -93,7 +325,7 @@
     },
     {
       "name": "Combat_EndAttacker",
-      "guid": "D6EC0B024DA62EE901562B9EB3FAB9A0",
+      "guid": "E47357F74A00F552CB44468DE533CFA7",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -102,7 +334,7 @@
     },
     {
       "name": "Combat_EndObserver",
-      "guid": "3EA2F3A94F3EE25D72B6B1B58B6F66AF",
+      "guid": "99C786AA4A993683EEAE28B5B765A388",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -111,7 +343,7 @@
     },
     {
       "name": "Combat_UpdateObserver",
-      "guid": "120B412745DF9B96BB4A19BDD5FA768E",
+      "guid": "C2D390074F5D03839C86D7B4AF7F62CD",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -120,7 +352,7 @@
     },
     {
       "name": "Combat_UpdateAttacker",
-      "guid": "D90016E742E416D35AA1DC8F36993E21",
+      "guid": "DF3175FD463BC14DE4CC64B545094C52",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -129,7 +361,7 @@
     },
     {
       "name": "Combat_BeginAttacker",
-      "guid": "9DA2CC3F4554E67E704985AF2DF06544",
+      "guid": "47D638C24F67F71A8E4109BBA58E230F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -138,7 +370,7 @@
     },
     {
       "name": "Combat_Interrupt",
-      "guid": "DD6B913E48BF71E25AE27C94828F1764",
+      "guid": "5C8CCE794A22DF1B8EFB3F981EF5D8B9",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -147,7 +379,7 @@
     },
     {
       "name": "Combat_InitializeProfileFromStyle",
-      "guid": "E2921F804AC8258DD46EC985F78E5DA3",
+      "guid": "0C7E5D73464EF76590BFBBA22CAFCA20",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -156,7 +388,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "17BE2006474420764DDCD2ABEFA24067",
+      "guid": "1FFA40DF49701B74DA96A0831A338391",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -165,7 +397,7 @@
     },
     {
       "name": "Combat_OnAttackFinished",
-      "guid": "9F0E6D2C4FB9B3CD9E78CFBB98943722",
+      "guid": "B7C940F945807D6565E14E9485CFE7F9",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -174,7 +406,7 @@
     },
     {
       "name": "ReceiveEndPlay",
-      "guid": "11C71EA446D9620B99D6F0B2242E8B8B",
+      "guid": "4A78757746B16245A0BA5098B6113C5A",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -184,41 +416,106 @@
     {
       "name": "Combat_CanAttackPlayer",
       "guid": "2B2D5B45427FFACC5B92748BBA00D67B",
-      "node_count": 32,
-      "pin_count": 93,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
+      "node_count": 4,
+      "pin_count": 10,
+      "connection_count": 4,
+      "exec_connection_count": 2,
+      "data_connection_count": 2
     },
     {
       "name": "Combat_ApplyProfile",
       "guid": "9E97978046D8E2238CD71F92F03A69E6",
-      "node_count": 12,
-      "pin_count": 37,
+      "node_count": 5,
+      "pin_count": 17,
       "connection_count": 6,
       "exec_connection_count": 4,
       "data_connection_count": 2
     }
   ],
   "stats": {
-    "authored_graph_count": 2,
+    "authored_graph_count": 15,
     "generated_graph_count": 13,
-    "authored_node_count": 331,
-    "authored_pin_count": 1078,
-    "authored_connection_count": 43,
-    "generated_node_count": 70,
-    "generated_pin_count": 201
+    "authored_node_count": 822,
+    "authored_pin_count": 2612,
+    "authored_connection_count": 982,
+    "generated_node_count": 35,
+    "generated_pin_count": 98
   },
   "graph_files": [
+    {
+      "name": "OnEliteActionFinished",
+      "kind": "delegate",
+      "file": "graphs/OnEliteActionFinished.json"
+    },
     {
       "name": "EventGraph",
       "kind": "event",
       "file": "graphs/EventGraph.json"
     },
     {
+      "name": "ApplyActionCooldown",
+      "kind": "function",
+      "file": "graphs/ApplyActionCooldown.json"
+    },
+    {
+      "name": "CancelCurrentAction",
+      "kind": "function",
+      "file": "graphs/CancelCurrentAction.json"
+    },
+    {
+      "name": "CanExecuteAction",
+      "kind": "function",
+      "file": "graphs/CanExecuteAction.json"
+    },
+    {
+      "name": "CanKeepAction",
+      "kind": "function",
+      "file": "graphs/CanKeepAction.json"
+    },
+    {
+      "name": "CheckActiveAction",
+      "kind": "function",
+      "file": "graphs/CheckActiveAction.json"
+    },
+    {
+      "name": "FinalizeAction",
+      "kind": "function",
+      "file": "graphs/FinalizeAction.json"
+    },
+    {
+      "name": "GetActionCooldownRemaining",
+      "kind": "function",
+      "file": "graphs/GetActionCooldownRemaining.json"
+    },
+    {
+      "name": "GetAvailableActions",
+      "kind": "function",
+      "file": "graphs/GetAvailableActions.json"
+    },
+    {
+      "name": "GetCombatTarget",
+      "kind": "function",
+      "file": "graphs/GetCombatTarget.json"
+    },
+    {
+      "name": "IsActionInProgress",
+      "kind": "function",
+      "file": "graphs/IsActionInProgress.json"
+    },
+    {
       "name": "LogEliteEvent",
       "kind": "function",
       "file": "graphs/LogEliteEvent.json"
+    },
+    {
+      "name": "TryStartAction",
+      "kind": "function",
+      "file": "graphs/TryStartAction.json"
+    },
+    {
+      "name": "ValidateActionDefinition",
+      "kind": "function",
+      "file": "graphs/ValidateActionDefinition.json"
     }
   ]
 }

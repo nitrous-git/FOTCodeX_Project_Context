@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "blueprint": {
+    "name": "DA_EliteCombatAction",
+    "class": "/Script/Engine.Blueprint",
+    "guid": "60A577C641A7437C5CCA25B89186B2D6",
+    "parent_class": "/Script/CoreUObject.Class'/Script/Engine.PrimaryDataAsset'"
+  },
+  "variables": [
+    {
+      "name": "ActionMontage",
+      "guid": "DCB62A3D4416839EC51760BEA579A5C6",
+      "friendly_name": "Action Montage",
+      "category": "INVTEXT(\"Animation\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "object",
+        "sub_category": null,
+        "sub_category_object": "/Script/CoreUObject.Class'/Script/Engine.AnimMontage'",
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bFaceTargetOnStart",
+      "guid": "0D3EB33C4BC7ABD88E78C58B1D92141C",
+      "friendly_name": "Face Target on Start",
+      "category": "INVTEXT(\"Execution\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bRequiresLineOfSight",
+      "guid": "8A4A221B46C68D03A6ECE8AEA63F0816",
+      "friendly_name": "Requires Line Of Sight",
+      "category": "INVTEXT(\"Eligibility\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "bStopMovementOnStart",
+      "guid": "4D774F6D4A7F7289D43CF5B64D598CF7",
+      "friendly_name": "Stop Movement on Start",
+      "category": "INVTEXT(\"Execution\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "Cooldown",
+      "guid": "5081C191420F4584B9CCADAF54D1839A",
+      "friendly_name": "Cooldown",
+      "category": "INVTEXT(\"Timing\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "MaximumFacingAngle",
+      "guid": "AAFDBC1A41B547D6BCC775B7327C5FBD",
+      "friendly_name": "Maximum Facing Angle",
+      "category": "INVTEXT(\"Eligibility\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "MaximumRange",
+      "guid": "2F95C1604DF92746B19DC9844EB728E1",
+      "friendly_name": "Maximum Range",
+      "category": "INVTEXT(\"Eligibility\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "MinimumRange",
+      "guid": "02B75BAB43820B05CA6D2B86D5A80B43",
+      "friendly_name": "Minimum Range",
+      "category": "INVTEXT(\"Eligibility\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "MontageSection",
+      "guid": "486D3FD1441CDDD735E98680EF14634A",
+      "friendly_name": "Montage Section",
+      "category": "INVTEXT(\"Animation\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "name",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "PlayRate",
+      "guid": "7301578740A5BD3DEAB7DCA950AB692F",
+      "friendly_name": "Play Rate",
+      "category": "INVTEXT(\"Animation\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "RecoveryDuration",
+      "guid": "58975706488E517D5733CDA59B4E14CC",
+      "friendly_name": "Recovery Duration",
+      "category": "INVTEXT(\"Timing\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
+      "name": "SelectionWeight",
+      "guid": "E5D9D4F844900C9AC11241B8CFC4F1DE",
+      "friendly_name": "Selection Weight",
+      "category": "INVTEXT(\"Timing\")",
+      "property_flags": 5,
+      "default_value": null,
+      "type": {
+        "category": "real",
+        "sub_category": "double",
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    }
+  ],
+  "graphs": [
+    {
+      "name": "EventGraph",
+      "kind": "event",
+      "guid": "A75668E64FD2B8F96587399B817BB58C",
+      "node_count": 0,
+      "pin_count": 0,
+      "connection_count": 0,
+      "exec_connection_count": 0,
+      "data_connection_count": 0
+    }
+  ],
+  "generated_graphs": [],
+  "stats": {
+    "authored_graph_count": 1,
+    "generated_graph_count": 0,
+    "authored_node_count": 0,
+    "authored_pin_count": 0,
+    "authored_connection_count": 0,
+    "generated_node_count": 0,
+    "generated_pin_count": 0
+  },
+  "graph_files": [
+    {
+      "name": "EventGraph",
+      "kind": "event",
+      "file": "graphs/EventGraph.json"
+    }
+  ]
+}
